@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>香港远洋船代市场份额与加油锚地动态看板 | WIO SHIPPING</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+  <script src="./data.js"></script>
+  <style>
+    :root {
+      --navy-900: #0a192f;
+      --navy-800: #112645;
+      --navy-700: #1b365d;
+      --blue-600: #1d4ed8;
+      --blue-500: #2563eb;
+      --teal-600: #0d9488;
+      --amber-600: #d97706;
+      --amber-500: #f59e0b;
+      --wio-accent: #ea580c;
+      --wio-bg: #fff7ed;
+      --wio-border: #fdba74;
+      --bg-canvas: #f1f5f9;
+      --bg-card: #ffffff;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header */
+    .topbar {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 55%, var(--navy-700) 100%);
+      color: #fff;
+      padding: 20px 28px 22px;
+      border-bottom: 3px solid var(--amber-500);
+      box-shadow: var(--shadow-md);
+    }
+    .topbar-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .brand-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #fff;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      box-shadow: 0 2px 6px rgba(234, 88, 12, 0.35);
+    }
+    .topbar h1 {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+    .topbar-sub {
+      color: #cbd5e1;
+      font-size: 13px;
+      margin-top: 4px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+    .live-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      margin-right: 6px;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+    }
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      border: none;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--amber-500);
+      color: #0f172a;
+    }
+    .btn-primary:hover { background: #fbbf24; transform: translateY(-1px); }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.2); }
+    .btn-sm {
+      padding: 5px 10px;
+      font-size: 12px;
+      border-radius: 6px;
+    }
+    .btn-light {
+      background: #f8fafc;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+    .btn-light:hover { background: #e2e8f0; }
+
+    /* Container */
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 20px 24px 48px;
+    }
+
+    /* Filter Bar */
+    .control-bar {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .scope-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill:hover { border-color: #94a3b8; color: var(--text-primary); }
+    .pill.active {
+      background: var(--navy-800);
+      color: #fff;
+      border-color: var(--navy-800);
+      box-shadow: 0 2px 6px rgba(17, 38, 69, 0.22);
+    }
+    .pill.active-bunker {
+      background: linear-gradient(135deg, #d97706, #ea580c);
+      color: #fff;
+      border-color: #ea580c;
+      box-shadow: 0 2px 8px rgba(234, 88, 12, 0.28);
+    }
+    .filter-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    select, input[type="text"] {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 13px;
+      color: var(--text-primary);
+      background: #fff;
+      outline: none;
+    }
+    select:focus, input[type="text"]:focus {
+      border-color: var(--blue-500);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+    .active-agent-chip {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      background: #dbeafe;
+      color: #1e40af;
+      border: 1px solid #93c5fd;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .active-agent-chip button {
+      border: none;
+      background: transparent;
+      color: #1e40af;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 14px;
+      line-height: 1;
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 1200px) { .kpi-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 720px) { .kpi-grid { grid-template-columns: repeat(1, 1fr); } }
+
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+    }
+    .kpi-card.wio-card {
+      background: linear-gradient(135deg, #fff7ed 0%, #ffffff 70%);
+      border: 1.5px solid var(--wio-border);
+      border-left: 5px solid var(--wio-accent);
+    }
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .kpi-value {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin: 6px 0 4px;
+      line-height: 1.15;
+    }
+    .kpi-card.wio-card .kpi-value { color: #c2410c; }
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    /* WIO Spotlight Panel */
+    .wio-spotlight {
+      background: linear-gradient(90deg, #fff7ed 0%, #fffbeb 50%, #ffffff 100%);
+      border: 1px solid var(--wio-border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .spotlight-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .spotlight-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #9a3412;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wio-vessels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 10px;
+    }
+    .wio-vessel-chip {
+      background: #fff;
+      border: 1px solid #fed7aa;
+      border-radius: 10px;
+      padding: 10px 13px;
+      font-size: 12.5px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .wio-vessel-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .vessel-name { font-weight: 700; color: var(--navy-900); font-size: 13.5px; }
+
+    /* Charts Grid */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .charts-grid-equal {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 1024px) {
+      .charts-grid, .charts-grid-equal { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .card-subtitle {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .chart-box {
+      width: 100%;
+      height: 360px;
+    }
+    .chart-box-sm {
+      width: 100%;
+      height: 300px;
+    }
+
+    /* Tabs & Tables */
+    .tabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { background: #f1f5f9; color: var(--text-primary); }
+    .tab-btn.active {
+      background: var(--navy-800);
+      color: #fff;
+    }
+    .tab-badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 11px;
+      background: rgba(148, 163, 184, 0.22);
+    }
+    .tab-btn.active .tab-badge {
+      background: rgba(255, 255, 255, 0.22);
+      color: #fff;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      max-height: 540px;
+      overflow-y: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    thead th {
+      position: sticky;
+      top: 0;
+      background: #f8fafc;
+      color: var(--text-secondary);
+      font-weight: 700;
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+      z-index: 2;
+    }
+    tbody td {
+      padding: 9px 12px;
+      border-bottom: 1px solid #f1f5f9;
+      vertical-align: middle;
+    }
+    tbody tr:hover { background: #f8fafc; }
+    tbody tr.wio-row {
+      background: #fff7ed !important;
+      font-weight: 600;
+    }
+    tbody tr.wio-row td:first-child {
+      border-left: 4px solid var(--wio-accent);
+    }
+
+    /* Badges */
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .tag-wio { background: #ea580c; color: #fff; }
+    .tag-bunker { background: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+    .tag-container { background: #dbeafe; color: #1e40af; }
+    .tag-oil { background: #fce7f3; color: #9d174d; }
+    .tag-inport { background: #dcfce7; color: #166534; }
+    .tag-departed { background: #f1f5f9; color: #475569; }
+    .tag-due { background: #e0e7ff; color: #3730a3; }
+    .tag-laidup { background: #fee2e2; color: #991b1b; }
+
+    .share-bar-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 130px;
+    }
+    .share-bar-bg {
+      flex: 1;
+      height: 7px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .share-bar-fill {
+      height: 100%;
+      background: var(--blue-500);
+      border-radius: 999px;
+    }
+    .wio-row .share-bar-fill { background: var(--wio-accent); }
+
+    .tab-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* Footer Note */
+    .methodology {
+      margin-top: 22px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+    .methodology h4 {
+      font-size: 13.5px;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+    .methodology ul {
+      padding-left: 18px;
+      display: grid;
+      gap: 4px;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--text-muted);
+      font-size: 13.5px;
+    }
+    .agent-link {
+      color: var(--blue-600);
+      cursor: pointer;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .agent-link:hover { text-decoration: underline; }
+    .wio-row .agent-link { color: #c2410c; }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div>
+      <div class="brand-title">
+        <span class="brand-badge">WIO SHIPPING · 全益船務</span>
+        <h1>香港远洋船代市场份额与加油锚地动态看板</h1>
+      </div>
+      <div class="topbar-sub">
+        <span><span class="live-dot"></span>官方数据源：香港海事处 (mardep.gov.hk / DATA.GOV.HK)</span>
+        <span id="metaUpdated">数据更新：加载中...</span>
+        <span id="metaSpan">累计统计区间：--</span>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-primary" onclick="exportRankingCSV()">📥 导出船代份额排名 (Excel)</button>
+      <button class="btn btn-outline" onclick="exportCallsCSV()">📋 导出当前筛选明细 (Excel)</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- Controls -->
+  <section class="control-bar">
+    <div class="scope-pills">
+      <button class="pill active-bunker" id="scopeBunker" onclick="setScope('bunker')">⛽ 加油/短停锚地市场（核心聚焦）</button>
+      <button class="pill" id="scopeNonContainer" onclick="setScope('non_container')">🚫 非集装箱班轮市场（全港）</button>
+      <button class="pill" id="scopeAll" onclick="setScope('all')">🚢 全港远洋船（全口径）</button>
+    </div>
+    <div class="filter-controls">
+      <span class="active-agent-chip" id="agentChip">
+        <span id="agentChipText"></span>
+        <button onclick="clearAgentFilter()" title="清除船代筛选">×</button>
+      </span>
+      <select id="timeFilter" onchange="renderAll()">
+        <option value="all">时间范围：全部累计</option>
+        <option value="36h">最近 36 小时</option>
+        <option value="7d">最近 7 天</option>
+        <option value="30d">最近 30 天</option>
+      </select>
+      <select id="shipTypeFilter" onchange="renderAll()">
+        <option value="all">船型：全部远洋船型</option>
+      </select>
+      <input type="text" id="searchInput" placeholder="搜索船代 / 船名 / 锚地 / 港口..." oninput="renderAll()" style="min-width: 220px;" />
+    </div>
+  </section>
+
+  <!-- KPI Cards -->
+  <section class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label"><span>统计口径靠港总艘次</span><span>🚢</span></div>
+      <div class="kpi-value" id="kpiTotalCalls">--</div>
+      <div class="kpi-sub" id="kpiTotalSub">--</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label"><span>活跃船代公司数</span><span>🏢</span></div>
+      <div class="kpi-value" id="kpiAgencies">--</div>
+      <div class="kpi-sub" id="kpiAgenciesSub">--</div>
+    </div>
+    <div class="kpi-card wio-card">
+      <div class="kpi-label"><span>WIO SHIPPING 当前表现</span><span>★</span></div>
+      <div class="kpi-value" id="kpiWioRank">--</div>
+      <div class="kpi-sub" id="kpiWioSub">--</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label"><span>平均在港/加油时长</span><span>⏱️</span></div>
+      <div class="kpi-value" id="kpiAvgStay">--</div>
+      <div class="kpi-sub" id="kpiAvgStaySub">--</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label"><span>未来 36h 预抵远洋船</span><span>📡</span></div>
+      <div class="kpi-value" id="kpiDue">--</div>
+      <div class="kpi-sub" id="kpiDueSub">--</div>
+    </div>
+  </section>
+
+  <!-- WIO Executive Spotlight -->
+  <section class="wio-spotlight">
+    <div class="spotlight-header">
+      <div class="spotlight-title">
+        <span>⭐ WIO SHIPPING SERVICE LIMITED（全益船務）实时船期与代理追踪</span>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn btn-sm btn-light" onclick="filterByAgent('WIO SHIPPING SERVICE LIMITED')">仅看 WIO 历史明细</button>
+      </div>
+    </div>
+    <div class="wio-vessels-grid" id="wioSpotlightGrid"></div>
+  </section>
+
+  <!-- Charts Row 1 -->
+  <section class="charts-grid">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title" id="chartRankTitle">Top 15 船代市场份额排行（点击柱条可钻取竞品船单）</div>
+          <div class="card-subtitle">橙色柱条为 WIO SHIPPING，其余按当前筛选口径艘次降序排列</div>
+        </div>
+      </div>
+      <div class="chart-box" id="chartAgentRank"></div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">船代市场份额占比（CR 集中度分布）</div>
+          <div class="card-subtitle" id="chartPieSubtitle">Top 8 船代 + WIO vs 其他船代</div>
+        </div>
+      </div>
+      <div class="chart-box" id="chartAgentShare"></div>
+    </div>
+  </section>
+
+  <!-- Charts Row 2 -->
+  <section class="charts-grid-equal">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">热门锚地 / 泊位靠港分布（Top 10）</div>
+          <div class="card-subtitle">南丫南/南丫西南/南丫东南危险品锚地为香港核心加油锚地</div>
+        </div>
+      </div>
+      <div class="chart-box-sm" id="chartLocations"></div>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <div class="card-title">每日靠港趋势 & 船型分布</div>
+          <div class="card-subtitle" id="chartTrendSubtitle">随 GitHub Actions 每日定时抓取自动积累月度趋势</div>
+        </div>
+        <div style="display:flex; gap:6px;">
+          <button class="btn btn-sm btn-light" id="btnViewShipType" onclick="setChart4Mode('shiptype')">船型结构</button>
+          <button class="btn btn-sm btn-light" id="btnViewDaily" onclick="setChart4Mode('daily')">每日趋势</button>
+        </div>
+      </div>
+      <div class="chart-box-sm" id="chartTrendOrType"></div>
+    </div>
+  </section>
+
+  <!-- Drilldown Tabs -->
+  <section class="card">
+    <div class="tabs-bar">
+      <button class="tab-btn active" id="tabBtnRanking" onclick="switchTab('ranking')">🏆 船代市场份额排行榜<span class="tab-badge" id="badgeRanking">0</span></button>
+      <button class="tab-btn" id="tabBtnCalls" onclick="switchTab('calls')">📋 历史靠港船舶明细<span class="tab-badge" id="badgeCalls">0</span></button>
+      <button class="tab-btn" id="tabBtnInport" onclick="switchTab('inport')">⚓ 当前在港远洋船（实时）<span class="tab-badge" id="badgeInport">0</span></button>
+      <button class="tab-btn" id="tabBtnDue" onclick="switchTab('due')">📡 未来 36h 预抵雷达<span class="tab-badge" id="badgeDue">0</span></button>
+    </div>
+
+    <!-- Tab 1: Ranking -->
+    <div id="tabRanking">
+      <div class="tab-toolbar">
+        <span id="rankingSummaryText">点击任意船代名称，即可一键查看该公司代理的所有船只明细。</span>
+        <span>排序：按当前口径靠港艘次降序</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>排名</th>
+              <th>船代公司 (Local Shipping Agent)</th>
+              <th>当前口径艘次</th>
+              <th>市场份额</th>
+              <th>加油/短停锚地艘次</th>
+              <th>锚地平均停留</th>
+              <th>主力船型</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyRanking"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Tab 2: Calls Detail -->
+    <div id="tabCalls" style="display:none;">
+      <div class="tab-toolbar">
+        <span id="callsSummaryText">--</span>
+        <span>按抵港/离港时间倒序排列</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>船名 / 呼号</th>
+              <th>代理公司 (Agent)</th>
+              <th>船型</th>
+              <th>锚地 / 泊位</th>
+              <th>区域标签</th>
+              <th>抵港时间 (HKT)</th>
+              <th>离港时间 (HKT)</th>
+              <th>停留时长</th>
+              <th>上一港 → 下一港</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyCalls"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Tab 3: In Port -->
+    <div id="tabInport" style="display:none;">
+      <div class="tab-toolbar">
+        <span id="inportSummaryText">--</span>
+        <label style="cursor:pointer; display:flex; align-items:center; gap:6px;">
+          <input type="checkbox" id="chkInportAnchorageOnly" onchange="renderInPort()" /> 仅看锚地船只
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>船名 / IMO</th>
+              <th>船籍 (Flag)</th>
+              <th>代理公司 (Agent)</th>
+              <th>船型</th>
+              <th>当前位置</th>
+              <th>抵港时间 (HKT)</th>
+              <th>已在港时长</th>
+              <th>状态标签</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyInport"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Tab 4: Due to Arrive -->
+    <div id="tabDue" style="display:none;">
+      <div class="tab-toolbar">
+        <span id="dueSummaryText">基于海事处未来 36h+ 预抵清单（RP04005i），便于业务团队提前监控竞品动向与散杂货船预抵。</span>
+        <label style="cursor:pointer; display:flex; align-items:center; gap:6px;">
+          <input type="checkbox" id="chkDueNonContainer" checked onchange="renderDue()" /> 剔除集装箱班轮（聚焦潜在加油/散杂货船）
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>预计抵港 ETA (HKT)</th>
+              <th>船名 / 呼号</th>
+              <th>船型</th>
+              <th>代理公司 (Agent)</th>
+              <th>上一港 (Last Port)</th>
+              <th>船籍</th>
+              <th>PASI / 状态</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyDue"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Methodology Note -->
+  <section class="methodology">
+    <h4>📌 数据口径与“加油锚地市场”识别说明（汇报参考）</h4>
+    <ul>
+      <li><strong>官方数据来源</strong>：自动对接香港海事处（Marine Department）及 DATA.GOV.HK 远洋船舶公开 XML 接口（<code>RP04005i</code> / <code>RP05005i</code> / <code>RP05505i</code> / <code>RP06005i</code> 及 VTMS 补充接口），仅统计远洋船舶（Ocean-Going Vessels），已排除内河及本地船只。</li>
+      <li><strong>为何需要定时自动累计</strong>：海事处官网仅提供最近 36 小时滚动快照，不提供历史船代份额。本系统通过自动化脚本每 6 小时抓取并按船名/呼号与航次时间窗口智能去重入库，持续沉淀出真实的周度、月度及季度市场份额。</li>
+      <li><strong>“加油/短停锚地市场”筛选逻辑</strong>：筛选停靠于香港各锚地（如南丫南锚地 South Lamma、南丫西南锚地 SW Lamma、南丫东南危险品锚地 SE Lamma DG、屯门/盘山石等）、属于商业远洋船型（排除拖轮/游艇/渔船/客船）且单次停留 ≤ 48 小时的航次；自动排除长期滞港/修船（>14天）船只，避免扭曲市场份额。</li>
+    </ul>
+  </section>
+</main>
+
+<script>
+let RAW_DATA = null;
+let CURRENT_SCOPE = 'bunker'; // 'bunker' | 'non_container' | 'all'
+let SELECTED_AGENT = '';
+let CURRENT_TAB = 'ranking';
+let CHART4_MODE = 'shiptype'; // 'shiptype' | 'daily'
+
+let chartRank = null;
+let chartShare = null;
+let chartLoc = null;
+let chart4 = null;
+
+let LAST_FILTERED_CALLS = [];
+let LAST_RANKING_ROWS = [];
+
+function esc(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function parseDateMs(str) {
+  if (!str) return null;
+  const norm = str.replace(' ', 'T') + (str.length === 16 ? ':00+08:00' : '');
+  const ms = Date.parse(norm);
+  return isNaN(ms) ? null : ms;
+}
+
+async function init() {
+  if (window.MARDEP_DATA) {
+    RAW_DATA = window.MARDEP_DATA;
+  } else {
+    try {
+      const resp = await fetch('./data.json?t=' + Date.now());
+      RAW_DATA = await resp.json();
+    } catch (e) {
+      document.body.innerHTML = '<div style="padding:40px;text-align:center;"><h2>无法加载数据文件</h2><p>请先运行 <code>python scripts/fetch_mardep.py</code> 生成最新海事处数据。</p></div>';
+      return;
+    }
+  }
+
+  populateHeaderMeta();
+  populateShipTypeOptions();
+
+  if (typeof echarts !== 'undefined') {
+    chartRank = echarts.init(document.getElementById('chartAgentRank'));
+    chartShare = echarts.init(document.getElementById('chartAgentShare'));
+    chartLoc = echarts.init(document.getElementById('chartLocations'));
+    chart4 = echarts.init(document.getElementById('chartTrendOrType'));
+
+    chartRank.on('click', (params) => {
+      if (params && params.data && params.data.agentName) {
+        filterByAgent(params.data.agentName);
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      chartRank && chartRank.resize();
+      chartShare && chartShare.resize();
+      chartLoc && chartLoc.resize();
+      chart4 && chart4.resize();
+    });
+  }
+
+  // Default chart4 mode: if we have >= 4 tracked days, show daily trend; else show ship type breakdown
+  const uniqueDates = new Set(getActiveBaseCalls().map(c => c.event_date).filter(Boolean));
+  CHART4_MODE = uniqueDates.size >= 4 ? 'daily' : 'shiptype';
+  updateChart4Buttons();
+
+  renderAll();
+}
+
+function getActiveBaseCalls() {
+  return (RAW_DATA?.calls || []).filter(c => !c.is_laid_up);
+}
+
+function populateHeaderMeta() {
+  const meta = RAW_DATA.meta || {};
+  document.getElementById('metaUpdated').textContent = `最新更新：${meta.updated_at_hkt || '--'} (HKT)`;
+  const active = getActiveBaseCalls();
+  const dates = active.map(c => c.event_date).filter(Boolean).sort();
+  const dMin = dates[0] || '--';
+  const dMax = dates[dates.length - 1] || '--';
+  const uniqueDays = new Set(dates).size;
+  document.getElementById('metaSpan').textContent = `累计覆盖：${dMin} 至 ${dMax}（${uniqueDays} 天 / ${active.length} 艘次）`;
+}
+
+function populateShipTypeOptions() {
+  const sel = document.getElementById('shipTypeFilter');
+  const types = Array.from(new Set(getActiveBaseCalls().map(c => c.ship_type_group).filter(Boolean))).sort();
+  types.forEach(t => {
+    const opt = document.createElement('option');
+    opt.value = t;
+    opt.textContent = t;
+    sel.appendChild(opt);
+  });
+}
+
+function setScope(scope) {
+  CURRENT_SCOPE = scope;
+  document.getElementById('scopeBunker').className = scope === 'bunker' ? 'pill active-bunker' : 'pill';
+  document.getElementById('scopeNonContainer').className = scope === 'non_container' ? 'pill active' : 'pill';
+  document.getElementById('scopeAll').className = scope === 'all' ? 'pill active' : 'pill';
+  renderAll();
+}
+
+function filterByAgent(agentName) {
+  SELECTED_AGENT = agentName;
+  const chip = document.getElementById('agentChip');
+  document.getElementById('agentChipText').textContent = `已筛选船代：${agentName}`;
+  chip.style.display = 'inline-flex';
+  switchTab('calls');
+  renderAll();
+}
+
+function clearAgentFilter() {
+  SELECTED_AGENT = '';
+  document.getElementById('agentChip').style.display = 'none';
+  renderAll();
+}
+
+function setChart4Mode(mode) {
+  CHART4_MODE = mode;
+  updateChart4Buttons();
+  renderChart4(LAST_FILTERED_CALLS);
+}
+
+function updateChart4Buttons() {
+  const b1 = document.getElementById('btnViewShipType');
+  const b2 = document.getElementById('btnViewDaily');
+  b1.style.background = CHART4_MODE === 'shiptype' ? '#112645' : '#f8fafc';
+  b1.style.color = CHART4_MODE === 'shiptype' ? '#fff' : '#0f172a';
+  b2.style.background = CHART4_MODE === 'daily' ? '#112645' : '#f8fafc';
+  b2.style.color = CHART4_MODE === 'daily' ? '#fff' : '#0f172a';
+}
+
+function switchTab(tab) {
+  CURRENT_TAB = tab;
+  ['ranking', 'calls', 'inport', 'due'].forEach(t => {
+    document.getElementById('tab' + t.charAt(0).toUpperCase() + t.slice(1)).style.display = t === tab ? 'block' : 'none';
+    document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1)).className = t === tab ? 'tab-btn active' : 'tab-btn';
+  });
+}
+
+function getFilteredCalls(ignoreAgentFilter = false) {
+  const base = getActiveBaseCalls();
+  const timeVal = document.getElementById('timeFilter').value;
+  const typeVal = document.getElementById('shipTypeFilter').value;
+  const q = (document.getElementById('searchInput').value || '').trim().toUpperCase();
+
+  const refNowMs = parseDateMs((RAW_DATA.meta?.updated_at_hkt || '').slice(0, 16)) || Date.now();
+  let cutoffMs = null;
+  if (timeVal === '36h') cutoffMs = refNowMs - 36 * 3600 * 1000;
+  else if (timeVal === '7d') cutoffMs = refNowMs - 7 * 86400 * 1000;
+  else if (timeVal === '30d') cutoffMs = refNowMs - 30 * 86400 * 1000;
+
+  return base.filter(c => {
+    if (CURRENT_SCOPE === 'bunker' && !c.is_bunkering_candidate) return false;
+    if (CURRENT_SCOPE === 'non_container' && c.ship_type_group.includes('Container')) return false;
+
+    if (cutoffMs !== null) {
+      const evMs = parseDateMs(c.event_time);
+      if (evMs !== null && evMs < cutoffMs) return false;
+    }
+    if (typeVal !== 'all' && c.ship_type_group !== typeVal) return false;
+    if (!ignoreAgentFilter && SELECTED_AGENT && c.agent_name !== SELECTED_AGENT) return false;
+    if (q) {
+      const hay = `${c.vessel_name} ${c.call_sign} ${c.agent_name} ${c.location} ${c.ship_type} ${c.last_port} ${c.next_port} ${c.flag}`.toUpperCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+}
+
+function buildAgentRanking(calls) {
+  const map = new Map();
+  calls.forEach(c => {
+    const ag = c.agent_name || 'UNKNOWN / UNSPECIFIED';
+    if (!map.has(ag)) {
+      map.set(ag, {
+        agent: ag,
+        is_wio: !!c.is_wio,
+        calls: 0,
+        bunkerCalls: 0,
+        stays: [],
+        shipTypes: {},
+      });
+    }
+    const item = map.get(ag);
+    item.calls += 1;
+    if (c.is_bunkering_candidate) item.bunkerCalls += 1;
+    if (c.stay_hours !== null && c.stay_hours !== undefined && c.is_anchorage) {
+      item.stays.push(Number(c.stay_hours));
+    }
+    const st = c.ship_type_group || '其他';
+    item.shipTypes[st] = (item.shipTypes[st] || 0) + 1;
+  });
+
+  const total = calls.length || 1;
+  const rows = Array.from(map.values()).sort((a, b) => {
+    if (b.calls !== a.calls) return b.calls - a.calls;
+    if (b.bunkerCalls !== a.bunkerCalls) return b.bunkerCalls - a.bunkerCalls;
+    return a.agent.localeCompare(b.agent);
+  });
+
+  // Competition ranking (tied counts get same rank)
+  let prevCalls = -1;
+  let currentRank = 0;
+  rows.forEach((r, idx) => {
+    if (r.calls !== prevCalls) {
+      currentRank = idx + 1;
+      prevCalls = r.calls;
+    }
+    r.rank = currentRank;
+    r.share = (r.calls / total) * 100;
+    r.avgStay = r.stays.length ? (r.stays.reduce((s, v) => s + v, 0) / r.stays.length) : null;
+    const topSt = Object.entries(r.shipTypes).sort((a, b) => b[1] - a[1])[0];
+    r.topShipType = topSt ? `${topSt[0].split(' ')[0]} (${topSt[1]})` : '--';
+  });
+  return rows;
+}
+
+function renderAll() {
+  // For KPIs & ranking charts, ignore single-agent drilldown filter so market share stays intact!
+  const scopeCalls = getFilteredCalls(true);
+  const tableCalls = getFilteredCalls(false);
+  LAST_FILTERED_CALLS = tableCalls;
+
+  const ranking = buildAgentRanking(scopeCalls);
+  LAST_RANKING_ROWS = ranking;
+
+  renderKPIs(scopeCalls, ranking);
+  renderWioSpotlight();
+  renderCharts(scopeCalls, ranking);
+  renderRankingTable(ranking);
+  renderCallsTable(tableCalls);
+  renderInPort();
+  renderDue();
+}
+
+function renderKPIs(scopeCalls, ranking) {
+  const allBase = getActiveBaseCalls();
+  const total = scopeCalls.length;
+  const pctOfAll = allBase.length ? ((total / allBase.length) * 100).toFixed(1) : '0.0';
+  document.getElementById('kpiTotalCalls').textContent = total;
+  const scopeLabel = CURRENT_SCOPE === 'bunker' ? '占全港远洋船' : (CURRENT_SCOPE === 'non_container' ? '占全港远洋船' : '含锚地及各码头');
+  document.getElementById('kpiTotalSub').textContent = CURRENT_SCOPE === 'all'
+    ? `其中加油/短停锚地 ${scopeCalls.filter(c => c.is_bunkering_candidate).length} 艘次`
+    : `${scopeLabel} ${pctOfAll}%（全港共 ${allBase.length} 艘次）`;
+
+  document.getElementById('kpiAgencies').textContent = ranking.length;
+  const top5Share = ranking.slice(0, 5).reduce((s, r) => s + r.share, 0).toFixed(1);
+  document.getElementById('kpiAgenciesSub').textContent = `Top 5 船代集中度 (CR5)：${top5Share}%`;
+
+  const wioRow = ranking.find(r => r.is_wio);
+  const wioInPort = (RAW_DATA.in_port || []).filter(v => v.is_wio).length;
+  const wioDue = (RAW_DATA.due_to_arrive || []).filter(v => v.is_wio).length;
+  if (wioRow) {
+    const tiedCount = ranking.filter(r => r.calls === wioRow.calls).length;
+    const rankStr = tiedCount > 1 ? `第 ${wioRow.rank} 名 (并列)` : `第 ${wioRow.rank} 名`;
+    document.getElementById('kpiWioRank').textContent = `${rankStr} · ${wioRow.calls} 艘`;
+    document.getElementById('kpiWioSub').textContent = `份额 ${wioRow.share.toFixed(1)}% ｜ 在港 ${wioInPort} 艘 · 预抵 ${wioDue} 艘`;
+  } else {
+    document.getElementById('kpiWioRank').textContent = '0 艘';
+    document.getElementById('kpiWioSub').textContent = `当前筛选无记录 ｜ 在港 ${wioInPort} 艘 · 预抵 ${wioDue} 艘`;
+  }
+
+  const stays = scopeCalls.map(c => c.stay_hours).filter(v => v !== null && v !== undefined);
+  if (stays.length) {
+    const avg = (stays.reduce((s, v) => s + Number(v), 0) / stays.length).toFixed(1);
+    document.getElementById('kpiAvgStay').textContent = `${avg} 小时`;
+    document.getElementById('kpiAvgStaySub').textContent = `基于 ${stays.length} 艘已离港完整航次计算`;
+  } else {
+    document.getElementById('kpiAvgStay').textContent = '--';
+    document.getElementById('kpiAvgStaySub').textContent = '暂无已离港完整航次';
+  }
+
+  const dueAll = RAW_DATA.due_to_arrive || [];
+  const dueNonCont = dueAll.filter(v => !v.ship_type_group.includes('Container')).length;
+  document.getElementById('kpiDue').textContent = dueAll.length;
+  document.getElementById('kpiDueSub').textContent = `非集装箱船 ${dueNonCont} 艘 ｜ WIO 预抵 ${wioDue} 艘`;
+}
+
+function renderWioSpotlight() {
+  const grid = document.getElementById('wioSpotlightGrid');
+  const cards = [];
+
+  (RAW_DATA.in_port || []).filter(v => v.is_wio).forEach(v => {
+    cards.push(`
+      <div class="wio-vessel-chip">
+        <div class="wio-vessel-top">
+          <span class="vessel-name">${esc(v.vessel_name)}</span>
+          <span class="tag tag-inport">⚓ 当前在港</span>
+        </div>
+        <div style="color:#475569;">${esc(v.ship_type_group)} · ${esc(v.flag || '--')}</div>
+        <div style="color:#0f172a; font-weight:600;">📍 ${esc(v.location)}</div>
+        <div style="color:#64748b;">抵港：${esc(v.arrival_time)} ${v.last_port ? '· 来自 ' + esc(v.last_port) : ''}</div>
+      </div>
+    `);
+  });
+
+  (RAW_DATA.due_to_arrive || []).filter(v => v.is_wio).forEach(v => {
+    cards.push(`
+      <div class="wio-vessel-chip">
+        <div class="wio-vessel-top">
+          <span class="vessel-name">${esc(v.vessel_name)}</span>
+          <span class="tag tag-due">📡 即将抵港</span>
+        </div>
+        <div style="color:#475569;">${esc(v.ship_type_group)} · 呼号 ${esc(v.call_sign)}</div>
+        <div style="color:#0f172a; font-weight:600;">ETA：${esc(v.eta)}</div>
+        <div style="color:#64748b;">上一港：${esc(v.last_port || '--')} · 状态 ${esc(v.status || v.pasi)}</div>
+      </div>
+    `);
+  });
+
+  getActiveBaseCalls().filter(v => v.is_wio && v.status === 'Departed').slice(0, 4).forEach(v => {
+    cards.push(`
+      <div class="wio-vessel-chip">
+        <div class="wio-vessel-top">
+          <span class="vessel-name">${esc(v.vessel_name)}</span>
+          <span class="tag tag-departed">✅ 近期已离港</span>
+        </div>
+        <div style="color:#475569;">${esc(v.ship_type_group)} · 停留 <strong>${v.stay_hours != null ? v.stay_hours + 'h' : '--'}</strong></div>
+        <div style="color:#0f172a; font-weight:600;">📍 ${esc(v.location)}</div>
+        <div style="color:#64748b;">${esc(v.arrival_time)} → ${esc(v.departure_time)}</div>
+      </div>
+    `);
+  });
+
+  grid.innerHTML = cards.length
+    ? cards.join('')
+    : '<div class="empty-state" style="padding:14px;">当前海事处 36 小时窗口内暂未出现 WIO SHIPPING 记录（随系统每日累计将自动留存历史）。</div>';
+}
+
+function renderCharts(scopeCalls, ranking) {
+  if (!chartRank) return;
+
+  // 1. Top 15 Horizontal Bar
+  const top15 = ranking.slice(0, 15).slice().reverse();
+  const scopeText = CURRENT_SCOPE === 'bunker' ? '加油/短停锚地' : (CURRENT_SCOPE === 'non_container' ? '非集装箱远洋船' : '全港远洋船');
+  document.getElementById('chartRankTitle').textContent = `Top 15 船代排名（${scopeText} · 点击柱条查看船单）`;
+
+  chartRank.setOption({
+    tooltip: {
+      trigger: 'axis',
+      axisPointer: { type: 'shadow' },
+      formatter: (params) => {
+        const p = params[0];
+        const d = p.data;
+        return `<div style="font-weight:700;margin-bottom:4px;">${esc(d.agentName)}</div>
+                排名：第 ${d.rank} 名<br/>
+                靠港艘次：<b>${d.value}</b> 艘（份额 <b>${d.share.toFixed(1)}%</b>）<br/>
+                其中加油锚地：${d.bunkerCalls} 艘`;
+      }
+    },
+    grid: { left: 195, right: 54, top: 10, bottom: 24 },
+    xAxis: { type: 'value', minInterval: 1, splitLine: { lineStyle: { color: '#f1f5f9' } } },
+    yAxis: {
+      type: 'category',
+      data: top15.map(r => (r.is_wio ? '★ ' : '') + (r.agent.length > 26 ? r.agent.slice(0, 25) + '…' : r.agent)),
+      axisLabel: {
+        fontSize: 11.5,
+        color: (val) => val.startsWith('★') ? '#c2410c' : '#334155',
+        fontWeight: (val) => val.startsWith('★') ? 'bold' : 'normal',
+      }
+    },
+    series: [{
+      type: 'bar',
+      barMaxWidth: 18,
+      data: top15.map(r => ({
+        value: r.calls,
+        agentName: r.agent,
+        rank: r.rank,
+        share: r.share,
+        bunkerCalls: r.bunkerCalls,
+        itemStyle: {
+          color: r.is_wio ? '#ea580c' : (r.agent === SELECTED_AGENT ? '#0d9488' : '#2563eb'),
+          borderRadius: [0, 5, 5, 0],
+        }
+      })),
+      label: {
+        show: true,
+        position: 'right',
+        fontSize: 11.5,
+        color: '#334155',
+        formatter: (p) => `${p.value} (${p.data.share.toFixed(1)}%)`
+      }
+    }]
+  }, true);
+
+  // 2. Market Share Donut
+  const top8 = ranking.slice(0, 8);
+  const wioInTop8 = top8.some(r => r.is_wio);
+  const pieItems = top8.map(r => ({
+    name: r.is_wio ? '★ WIO SHIPPING' : (r.agent.length > 20 ? r.agent.slice(0, 19) + '…' : r.agent),
+    value: r.calls,
+    itemStyle: r.is_wio ? { color: '#ea580c' } : undefined,
+  }));
+  let usedCalls = top8.reduce((s, r) => s + r.calls, 0);
+  if (!wioInTop8) {
+    const wio = ranking.find(r => r.is_wio);
+    if (wio) {
+      pieItems.push({ name: '★ WIO SHIPPING', value: wio.calls, itemStyle: { color: '#ea580c' } });
+      usedCalls += wio.calls;
+    }
+  }
+  const otherCalls = Math.max(0, scopeCalls.length - usedCalls);
+  if (otherCalls > 0) {
+    pieItems.push({ name: `其他 ${Math.max(0, ranking.length - pieItems.length)} 家船代`, value: otherCalls, itemStyle: { color: '#cbd5e1' } });
+  }
+
+  chartShare.setOption({
+    tooltip: { trigger: 'item', formatter: '{b}<br/>艘次：{c} 艘（{d}%）' },
+    legend: { bottom: 0, type: 'scroll', textStyle: { fontSize: 11.5 } },
+    color: ['#1d4ed8', '#0284c7', '#0d9488', '#4f46e5', '#7c3aed', '#0891b2', '#3b82f6', '#64748b'],
+    series: [{
+      type: 'pie',
+      radius: ['44%', '72%'],
+      center: ['50%', '44%'],
+      avoidLabelOverlap: true,
+      itemStyle: { borderRadius: 6, borderColor: '#fff', borderWidth: 2 },
+      label: { show: true, formatter: '{d}%', fontSize: 11.5 },
+      data: pieItems
+    }]
+  }, true);
+
+  // 3. Top 10 Anchorages / Berths
+  const locMap = {};
+  scopeCalls.forEach(c => {
+    const loc = c.location || '未注明';
+    locMap[loc] = (locMap[loc] || 0) + 1;
+  });
+  const topLocs = Object.entries(locMap).sort((a, b) => b[1] - a[1]).slice(0, 10).reverse();
+  chartLoc.setOption({
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+    grid: { left: 205, right: 36, top: 10, bottom: 22 },
+    xAxis: { type: 'value', minInterval: 1, splitLine: { lineStyle: { color: '#f1f5f9' } } },
+    yAxis: {
+      type: 'category',
+      data: topLocs.map(([k]) => k.length > 28 ? k.slice(0, 27) + '…' : k),
+      axisLabel: { fontSize: 11 }
+    },
+    series: [{
+      type: 'bar',
+      barMaxWidth: 16,
+      data: topLocs.map(([k, v]) => ({
+        value: v,
+        itemStyle: {
+          color: k.toUpperCase().includes('LAMMA') ? '#d97706' : (k.toUpperCase().includes('ANCHORAGE') ? '#0d9488' : '#3b82f6'),
+          borderRadius: [0, 4, 4, 0],
+        }
+      })),
+      label: { show: true, position: 'right', fontSize: 11.5 }
+    }]
+  }, true);
+
+  // 4. Ship Type OR Daily Trend
+  renderChart4(scopeCalls);
+}
+
+function renderChart4(scopeCalls) {
+  if (!chart4) return;
+  if (CHART4_MODE === 'shiptype') {
+    document.getElementById('chartTrendSubtitle').textContent = '当前筛选口径下的远洋船型结构占比';
+    const stMap = {};
+    scopeCalls.forEach(c => {
+      const k = c.ship_type_group || '其他';
+      stMap[k] = (stMap[k] || 0) + 1;
+    });
+    const stData = Object.entries(stMap).sort((a, b) => b[1] - a[1]).map(([name, value]) => ({ name, value }));
+    chart4.setOption({
+      tooltip: { trigger: 'item', formatter: '{b}<br/>艘次：{c} 艘（{d}%）' },
+      legend: { bottom: 0, type: 'scroll', textStyle: { fontSize: 11.5 } },
+      color: ['#0d9488', '#2563eb', '#d97706', '#7c3aed', '#e11d48', '#64748b'],
+      series: [{
+        type: 'pie',
+        radius: ['38%', '68%'],
+        center: ['50%', '43%'],
+        itemStyle: { borderRadius: 5, borderColor: '#fff', borderWidth: 2 },
+        label: { formatter: '{b}\n{c}艘 ({d}%)', fontSize: 11 },
+        data: stData
+      }]
+    }, true);
+  } else {
+    document.getElementById('chartTrendSubtitle').textContent = '按日累计统计（每日自动定时抓取，时间越长趋势越清晰）';
+    const byDay = {};
+    scopeCalls.forEach(c => {
+      const d = c.event_date;
+      if (!d) return;
+      if (!byDay[d]) byDay[d] = { total: 0, wio: 0 };
+      byDay[d].total += 1;
+      if (c.is_wio) byDay[d].wio += 1;
+    });
+    const days = Object.keys(byDay).sort();
+    chart4.setOption({
+      tooltip: { trigger: 'axis' },
+      legend: { top: 0 },
+      grid: { left: 42, right: 24, top: 34, bottom: 28 },
+      xAxis: { type: 'category', data: days, axisLabel: { fontSize: 11 } },
+      yAxis: { type: 'value', minInterval: 1 },
+      series: [
+        {
+          name: '当前口径总艘次',
+          type: 'bar',
+          barMaxWidth: 28,
+          itemStyle: { color: '#2563eb', borderRadius: [4, 4, 0, 0] },
+          data: days.map(d => byDay[d].total)
+        },
+        {
+          name: 'WIO SHIPPING 代理',
+          type: 'line',
+          smooth: true,
+          symbolSize: 8,
+          itemStyle: { color: '#ea580c' },
+          lineStyle: { width: 3 },
+          data: days.map(d => byDay[d].wio)
+        }
+      ]
+    }, true);
+  }
+}
+
+function renderRankingTable(ranking) {
+  document.getElementById('badgeRanking').textContent = ranking.length;
+  const tbody = document.getElementById('tbodyRanking');
+  if (!ranking.length) {
+    tbody.innerHTML = '<tr><td colspan="8" class="empty-state">当前筛选条件下暂无船代记录</td></tr>';
+    return;
+  }
+  const maxShare = ranking[0]?.share || 1;
+  tbody.innerHTML = ranking.map(r => `
+    <tr class="${r.is_wio ? 'wio-row' : ''}">
+      <td><strong>#${r.rank}</strong></td>
+      <td>
+        <a class="agent-link" onclick="filterByAgent('${esc(r.agent).replace(/'/g, "\\'")}')">${esc(r.agent)}</a>
+        ${r.is_wio ? ' <span class="tag tag-wio">本公司</span>' : ''}
+      </td>
+      <td><strong>${r.calls}</strong> 艘</td>
+      <td>
+        <div class="share-bar-wrap">
+          <div class="share-bar-bg"><div class="share-bar-fill" style="width:${Math.min(100, (r.share / maxShare) * 100)}%"></div></div>
+          <span style="min-width:44px;text-align:right;">${r.share.toFixed(1)}%</span>
+        </div>
+      </td>
+      <td>${r.bunkerCalls} 艘</td>
+      <td>${r.avgStay !== null ? r.avgStay.toFixed(1) + ' h' : '--'}</td>
+      <td>${esc(r.topShipType)}</td>
+      <td><button class="btn btn-sm btn-light" onclick="filterByAgent('${esc(r.agent).replace(/'/g, "\\'")}')">看船单</button></td>
+    </tr>
+  `).join('');
+}
+
+function zoneTagHTML(c) {
+  if (c.is_bunkering_candidate) return '<span class="tag tag-bunker">⛽ 加油/短停锚地</span>';
+  if (c.zone_category.includes('Container')) return '<span class="tag tag-container">📦 集装箱码头</span>';
+  if (c.zone_category.includes('Oil')) return '<span class="tag tag-oil">🛢️ 油库码头</span>';
+  return `<span class="tag tag-departed">${esc(c.zone_category.split(' ')[0])}</span>`;
+}
+
+function renderCallsTable(calls) {
+  document.getElementById('badgeCalls').textContent = calls.length;
+  document.getElementById('callsSummaryText').textContent = SELECTED_AGENT
+    ? `当前仅展示【${SELECTED_AGENT}】的 ${calls.length} 条靠港记录`
+    : `共筛选出 ${calls.length} 条远洋船靠港记录`;
+
+  const tbody = document.getElementById('tbodyCalls');
+  if (!calls.length) {
+    tbody.innerHTML = '<tr><td colspan="9" class="empty-state">无符合条件的船舶记录</td></tr>';
+    return;
+  }
+  tbody.innerHTML = calls.map(c => `
+    <tr class="${c.is_wio ? 'wio-row' : ''}">
+      <td>
+        <strong>${esc(c.vessel_name)}</strong>
+        <div style="font-size:11.5px;color:#64748b;">${esc(c.call_sign)}${c.imo_no ? ' · IMO ' + esc(c.imo_no) : ''}${c.flag ? ' · ' + esc(c.flag) : ''}</div>
+      </td>
+      <td>
+        <a class="agent-link" onclick="filterByAgent('${esc(c.agent_name).replace(/'/g, "\\'")}')">${esc(c.agent_name)}</a>
+        ${c.is_wio ? ' <span class="tag tag-wio">WIO</span>' : ''}
+      </td>
+      <td>${esc(c.ship_type_group.split(' ')[0])}<div style="font-size:11px;color:#64748b;">${esc(c.ship_type)}</div></td>
+      <td>${esc(c.location || '--')}</td>
+      <td>${zoneTagHTML(c)}</td>
+      <td style="white-space:nowrap;">${esc(c.arrival_time || '--')}</td>
+      <td style="white-space:nowrap;">${esc(c.departure_time || (c.status === 'In Port' ? '在港中' : '--'))}</td>
+      <td>${c.stay_hours != null ? `<strong>${c.stay_hours}h</strong>` : (c.in_port_hours != null ? `<span style="color:#0d9488;">已停 ${c.in_port_hours}h</span>` : '--')}</td>
+      <td style="font-size:12px;">${esc(c.last_port || '--')} → ${esc(c.next_port || '--')}</td>
+    </tr>
+  `).join('');
+}
+
+function renderInPort() {
+  const onlyAnch = document.getElementById('chkInportAnchorageOnly')?.checked;
+  const q = (document.getElementById('searchInput').value || '').trim().toUpperCase();
+  const list = (RAW_DATA?.in_port || []).filter(v => {
+    if (onlyAnch && !v.is_anchorage) return false;
+    if (q) {
+      const hay = `${v.vessel_name} ${v.agent_name} ${v.location} ${v.flag} ${v.ship_type}`.toUpperCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  document.getElementById('badgeInport').textContent = list.length;
+  document.getElementById('inportSummaryText').textContent = `当前实时在港远洋船 ${list.length} 艘（含长期滞港/修船 ${list.filter(v => v.is_laid_up).length} 艘，已自动从市场份额统计中排除）`;
+
+  const tbody = document.getElementById('tbodyInport');
+  if (!list.length) {
+    tbody.innerHTML = '<tr><td colspan="8" class="empty-state">暂无在港远洋船匹配</td></tr>';
+    return;
+  }
+  tbody.innerHTML = list.map(v => `
+    <tr class="${v.is_wio ? 'wio-row' : ''}">
+      <td><strong>${esc(v.vessel_name)}</strong><div style="font-size:11.5px;color:#64748b;">${esc(v.call_sign)} · IMO ${esc(v.imo_no || '--')}</div></td>
+      <td>${esc(v.flag || '--')}</td>
+      <td>${esc(v.agent_name)} ${v.is_wio ? '<span class="tag tag-wio">WIO</span>' : ''}</td>
+      <td>${esc(v.ship_type_group.split(' ')[0])}</td>
+      <td>${esc(v.location)}</td>
+      <td style="white-space:nowrap;">${esc(v.arrival_time)}</td>
+      <td>${v.in_port_hours != null ? (v.in_port_hours > 48 ? (v.in_port_hours / 24).toFixed(1) + ' 天' : v.in_port_hours + ' 小时') : '--'}</td>
+      <td>${v.is_laid_up ? '<span class="tag tag-laidup">滞港 >14天</span>' : zoneTagHTML(v)}</td>
+    </tr>
+  `).join('');
+}
+
+function renderDue() {
+  const nonContOnly = document.getElementById('chkDueNonContainer')?.checked;
+  const q = (document.getElementById('searchInput').value || '').trim().toUpperCase();
+  const list = (RAW_DATA?.due_to_arrive || []).filter(v => {
+    if (nonContOnly && v.ship_type_group.includes('Container')) return false;
+    if (q) {
+      const hay = `${v.vessel_name} ${v.agent_name} ${v.last_port} ${v.ship_type} ${v.flag}`.toUpperCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  document.getElementById('badgeDue').textContent = list.length;
+  const tbody = document.getElementById('tbodyDue');
+  if (!list.length) {
+    tbody.innerHTML = '<tr><td colspan="7" class="empty-state">暂无匹配的预抵远洋船</td></tr>';
+    return;
+  }
+  tbody.innerHTML = list.map(v => `
+    <tr class="${v.is_wio ? 'wio-row' : ''}">
+      <td style="white-space:nowrap;"><strong>${esc(v.eta)}</strong></td>
+      <td><strong>${esc(v.vessel_name)}</strong> <span style="color:#64748b;font-size:11.5px;">(${esc(v.call_sign)})</span></td>
+      <td>${esc(v.ship_type_group.split(' ')[0])}<div style="font-size:11px;color:#64748b;">${esc(v.ship_type)}</div></td>
+      <td>${esc(v.agent_name)} ${v.is_wio ? '<span class="tag tag-wio">WIO</span>' : ''}</td>
+      <td>${esc(v.last_port || '--')}</td>
+      <td>${esc(v.flag || '--')}</td>
+      <td><span class="tag tag-due">${esc(v.status || v.pasi || '--')}</span></td>
+    </tr>
+  `).join('');
+}
+
+function downloadCSV(filename, headers, rows) {
+  const escapeCell = (v) => {
+    const s = String(v ?? '');
+    return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+  };
+  const lines = [headers.map(escapeCell).join(',')];
+  rows.forEach(r => lines.push(r.map(escapeCell).join(',')));
+  const blob = new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8;' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+function exportRankingCSV() {
+  const dateTag = (RAW_DATA?.meta?.updated_at_hkt || 'latest').slice(0, 10);
+  const headers = ['排名', '船代公司', '是否WIO', '当前口径艘次', '市场份额(%)', '加油/短停锚地艘次', '锚地平均停留(小时)', '主力船型'];
+  const rows = LAST_RANKING_ROWS.map(r => [
+    r.rank, r.agent, r.is_wio ? '是' : '否', r.calls, r.share.toFixed(2), r.bunkerCalls,
+    r.avgStay !== null ? r.avgStay.toFixed(1) : '', r.topShipType
+  ]);
+  downloadCSV(`HK_Shipping_Agent_MarketShare_${CURRENT_SCOPE}_${dateTag}.csv`, headers, rows);
+}
+
+function exportCallsCSV() {
+  const dateTag = (RAW_DATA?.meta?.updated_at_hkt || 'latest').slice(0, 10);
+  const headers = ['日期', '船名', '呼号', 'IMO', '船籍', '船代公司', '船型分类', '原始船型', '锚地/泊位', '区域分类', '是否加油锚地', '抵港时间', '离港时间', '停留时长(小时)', '上一港', '下一港'];
+  const rows = LAST_FILTERED_CALLS.map(c => [
+    c.event_date, c.vessel_name, c.call_sign, c.imo_no, c.flag, c.agent_name,
+    c.ship_type_group, c.ship_type, c.location, c.zone_category,
+    c.is_bunkering_candidate ? '是' : '否', c.arrival_time, c.departure_time,
+    c.stay_hours ?? '', c.last_port, c.next_port
+  ]);
+  downloadCSV(`HK_OGV_Calls_Detail_${CURRENT_SCOPE}_${dateTag}.csv`, headers, rows);
+}
+
+window.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
