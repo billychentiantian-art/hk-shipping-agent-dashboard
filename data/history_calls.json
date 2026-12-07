@@ -1,5 +1,125 @@
 [
   {
+    "call_sign": "H3AX",
+    "vessel_name": "ATLANTIC FAIRY",
+    "ship_type": "BULK/ WOODCHIP/ CEMENT/ ORE CARRIER",
+    "agent_name": "GULF AGENCY CO (HK) LTD",
+    "location": "SOUTH LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-07 22:11",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "PANAMA",
+    "imo_no": "9668269",
+    "last_port": "YANGPU",
+    "next_port": "",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "散货船 (Bulk Carrier)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 0.4,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-07 22:11",
+    "event_date": "2026-12-07"
+  },
+  {
+    "call_sign": "E6ES3",
+    "vessel_name": "MERATUS LAMPUNG",
+    "ship_type": "CONTAINER",
+    "agent_name": "PENAVICO (HONG KONG) LIMITED",
+    "location": "SOUTH WEST LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-07 22:11",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "NIUE",
+    "imo_no": "1126679",
+    "last_port": "",
+    "next_port": "",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 0.4,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-07 22:11",
+    "event_date": "2026-12-07"
+  },
+  {
+    "call_sign": "BKLO",
+    "vessel_name": "EVER BEING",
+    "ship_type": "CONTAINER",
+    "agent_name": "EVERGREEN MARINE (HONG KONG) LTD",
+    "location": "KWAICHUNG CONTR. BERTH NO. 7 (TERMINAL 6)",
+    "arrival_time": "2026-12-07 21:38",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "TAIWAN, CHINA",
+    "imo_no": "9784142",
+    "last_port": "",
+    "next_port": "",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "葵涌集装箱码头 (Container Terminal)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 0.9,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-07 21:38",
+    "event_date": "2026-12-07"
+  },
+  {
+    "call_sign": "V7A5133",
+    "vessel_name": "ITAJAI EXPRESS",
+    "ship_type": "CONTAINER",
+    "agent_name": "PENAVICO (HONG KONG) LIMITED",
+    "location": "KWAICHUNG CONTR. BERTH NO.19 (TERMINAL 9)",
+    "arrival_time": "2026-12-07 21:35",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "MARSHALL ISLANDS",
+    "imo_no": "9520053",
+    "last_port": "VALPARAISO",
+    "next_port": "",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "葵涌集装箱码头 (Container Terminal)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 1.0,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-07 21:35",
+    "event_date": "2026-12-07"
+  },
+  {
     "call_sign": "VRTU4",
     "vessel_name": "NEXOE MAERSK",
     "ship_type": "CONTAINER",
@@ -27,7 +147,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 21:24",
     "event_date": "2026-12-07",
-    "in_port_hours": 0.6
+    "in_port_hours": 1.2
   },
   {
     "call_sign": "9V9925",
@@ -88,7 +208,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 20:59",
     "event_date": "2026-12-07",
-    "in_port_hours": 1.0
+    "in_port_hours": 1.6
   },
   {
     "call_sign": "VROD9",
@@ -118,7 +238,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 19:56",
     "event_date": "2026-12-07",
-    "in_port_hours": 2.0
+    "in_port_hours": 2.6
   },
   {
     "call_sign": "S6SO3",
@@ -148,7 +268,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 19:07",
     "event_date": "2026-12-07",
-    "in_port_hours": 2.9
+    "in_port_hours": 3.5
   },
   {
     "call_sign": "CQIP3",
@@ -178,7 +298,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 18:40",
     "event_date": "2026-12-07",
-    "in_port_hours": 3.3
+    "in_port_hours": 3.9
   },
   {
     "call_sign": "BPCJ7",
@@ -208,7 +328,7 @@
     "is_wio": true,
     "event_time": "2026-12-07 18:21",
     "event_date": "2026-12-07",
-    "in_port_hours": 3.6
+    "in_port_hours": 4.2
   },
   {
     "call_sign": "9V8501",
@@ -238,7 +358,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 18:09",
     "event_date": "2026-12-07",
-    "in_port_hours": 3.8
+    "in_port_hours": 4.4
   },
   {
     "call_sign": "D5WQ7",
@@ -268,7 +388,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 18:09",
     "event_date": "2026-12-07",
-    "in_port_hours": 3.8
+    "in_port_hours": 4.4
   },
   {
     "call_sign": "3E8796",
@@ -298,7 +418,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 17:26",
     "event_date": "2026-12-07",
-    "in_port_hours": 4.5
+    "in_port_hours": 5.1
   },
   {
     "call_sign": "3EZV",
@@ -328,7 +448,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 17:22",
     "event_date": "2026-12-07",
-    "in_port_hours": 4.6
+    "in_port_hours": 5.2
   },
   {
     "call_sign": "3EFF5",
@@ -358,7 +478,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 16:54",
     "event_date": "2026-12-07",
-    "in_port_hours": 5.1
+    "in_port_hours": 5.7
   },
   {
     "call_sign": "FMPF",
@@ -447,7 +567,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 14:01",
     "event_date": "2026-12-07",
-    "in_port_hours": 8.0
+    "in_port_hours": 8.6
   },
   {
     "call_sign": "3FPF4",
@@ -477,7 +597,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 13:40",
     "event_date": "2026-12-07",
-    "in_port_hours": 8.3
+    "in_port_hours": 8.9
   },
   {
     "call_sign": "6YYF7",
@@ -567,7 +687,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 11:57",
     "event_date": "2026-12-07",
-    "in_port_hours": 10.0
+    "in_port_hours": 10.6
   },
   {
     "call_sign": "V7PC2",
@@ -597,7 +717,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 11:57",
     "event_date": "2026-12-07",
-    "in_port_hours": 10.0
+    "in_port_hours": 10.6
   },
   {
     "call_sign": "9V7825",
@@ -627,7 +747,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 11:41",
     "event_date": "2026-12-07",
-    "in_port_hours": 10.3
+    "in_port_hours": 10.9
   },
   {
     "call_sign": "YJSP6",
@@ -776,7 +896,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 10:09",
     "event_date": "2026-12-07",
-    "in_port_hours": 11.8
+    "in_port_hours": 12.4
   },
   {
     "call_sign": "3E2585",
@@ -806,7 +926,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 10:06",
     "event_date": "2026-12-07",
-    "in_port_hours": 11.9
+    "in_port_hours": 12.5
   },
   {
     "call_sign": "D6A4704",
@@ -836,7 +956,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 09:44",
     "event_date": "2026-12-07",
-    "in_port_hours": 12.2
+    "in_port_hours": 12.8
   },
   {
     "call_sign": "4REB",
@@ -986,7 +1106,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 07:48",
     "event_date": "2026-12-07",
-    "in_port_hours": 14.2
+    "in_port_hours": 14.8
   },
   {
     "call_sign": "3FJV5",
@@ -1172,7 +1292,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 03:27",
     "event_date": "2026-12-07",
-    "in_port_hours": 18.5
+    "in_port_hours": 19.1
   },
   {
     "call_sign": "D5YV9",
@@ -1204,7 +1324,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 01:41",
     "event_date": "2026-12-07",
-    "in_port_hours": 20.3
+    "in_port_hours": 20.9
   },
   {
     "call_sign": "9V8590",
@@ -1522,7 +1642,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 00:00",
     "event_date": "2026-12-07",
-    "in_port_hours": 22.0
+    "in_port_hours": 22.6
   },
   {
     "call_sign": "T8A5536",
@@ -1682,7 +1802,7 @@
     "is_wio": false,
     "event_time": "2026-12-06 23:22",
     "event_date": "2026-12-06",
-    "in_port_hours": 22.6
+    "in_port_hours": 23.2
   },
   {
     "call_sign": "3WMM9",
@@ -1968,7 +2088,7 @@
     "is_wio": false,
     "event_time": "2026-12-06 19:07",
     "event_date": "2026-12-06",
-    "in_port_hours": 26.9
+    "in_port_hours": 27.5
   },
   {
     "call_sign": "BPCF",
@@ -2508,7 +2628,7 @@
     "is_wio": false,
     "event_time": "2026-12-06 14:24",
     "event_date": "2026-12-06",
-    "in_port_hours": 31.6
+    "in_port_hours": 32.2
   },
   {
     "call_sign": "BQBZ8",
@@ -3547,8 +3667,8 @@
     "agent_name": "T.S. LINES (HK) LIMITED",
     "location": "KWAICHUNG CONTR. BERTH NO. 7 (TERMINAL 6)",
     "arrival_time": "2026-12-05 22:49",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-07 19:55",
+    "status": "Departed",
     "flag": "MARSHALL ISLANDS",
     "imo_no": "9919254",
     "last_port": "SHEKOU, SHENZHEN",
@@ -3557,19 +3677,20 @@
     "trip_no": "2612058097",
     "sources": [
       "RP05005",
+      "RP05505i",
       "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
+    "stay_hours": 45.1,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
     "event_time": "2026-12-05 22:49",
     "event_date": "2026-12-05",
-    "in_port_hours": 47.2
+    "in_port_hours": null
   },
   {
     "call_sign": "D5TX8",
@@ -4314,7 +4435,7 @@
     "is_wio": false,
     "event_time": "2026-12-05 14:41",
     "event_date": "2026-12-05",
-    "in_port_hours": 55.3
+    "in_port_hours": 55.9
   },
   {
     "call_sign": "18009",
@@ -4344,7 +4465,7 @@
     "is_wio": false,
     "event_time": "2026-12-05 14:31",
     "event_date": "2026-12-05",
-    "in_port_hours": 55.5
+    "in_port_hours": 56.1
   },
   {
     "call_sign": "BH3660",
@@ -4403,7 +4524,7 @@
     "is_wio": false,
     "event_time": "2026-12-04 20:08",
     "event_date": "2026-12-04",
-    "in_port_hours": 73.8
+    "in_port_hours": 74.4
   },
   {
     "call_sign": "BG3702",
@@ -4433,7 +4554,7 @@
     "is_wio": false,
     "event_time": "2026-12-04 07:28",
     "event_date": "2026-12-04",
-    "in_port_hours": 86.5
+    "in_port_hours": 87.1
   },
   {
     "call_sign": "YE4507",
@@ -4463,7 +4584,7 @@
     "is_wio": false,
     "event_time": "2026-12-03 23:03",
     "event_date": "2026-12-03",
-    "in_port_hours": 94.9
+    "in_port_hours": 95.5
   },
   {
     "call_sign": "VRFH4",
@@ -4493,7 +4614,7 @@
     "is_wio": false,
     "event_time": "2026-12-03 18:52",
     "event_date": "2026-12-03",
-    "in_port_hours": 99.1
+    "in_port_hours": 99.7
   },
   {
     "call_sign": "A8VA4",
@@ -4523,7 +4644,7 @@
     "is_wio": false,
     "event_time": "2026-12-03 09:06",
     "event_date": "2026-12-03",
-    "in_port_hours": 108.9
+    "in_port_hours": 109.5
   },
   {
     "call_sign": "HPCY",
@@ -4553,7 +4674,7 @@
     "is_wio": false,
     "event_time": "2026-12-02 07:42",
     "event_date": "2026-12-02",
-    "in_port_hours": 134.3
+    "in_port_hours": 134.9
   },
   {
     "call_sign": "VRYH3",
@@ -4583,7 +4704,7 @@
     "is_wio": false,
     "event_time": "2026-11-30 13:30",
     "event_date": "2026-11-30",
-    "in_port_hours": 176.5
+    "in_port_hours": 177.1
   },
   {
     "call_sign": "A8WB4",
@@ -4613,7 +4734,7 @@
     "is_wio": false,
     "event_time": "2026-11-30 07:55",
     "event_date": "2026-11-30",
-    "in_port_hours": 182.1
+    "in_port_hours": 182.7
   },
   {
     "call_sign": "V3UE2",
@@ -4642,7 +4763,7 @@
     "is_wio": false,
     "event_time": "2026-11-26 20:45",
     "event_date": "2026-11-26",
-    "in_port_hours": 265.2
+    "in_port_hours": 265.8
   },
   {
     "call_sign": "C6VF5",
@@ -4672,7 +4793,7 @@
     "is_wio": false,
     "event_time": "2026-11-26 16:40",
     "event_date": "2026-11-26",
-    "in_port_hours": 269.3
+    "in_port_hours": 269.9
   },
   {
     "call_sign": "J5BG8",
@@ -4702,7 +4823,7 @@
     "is_wio": false,
     "event_time": "2026-11-15 05:30",
     "event_date": "2026-11-15",
-    "in_port_hours": 544.5
+    "in_port_hours": 545.1
   },
   {
     "call_sign": "5IM278",
@@ -4732,7 +4853,7 @@
     "is_wio": false,
     "event_time": "2026-10-21 21:59",
     "event_date": "2026-10-21",
-    "in_port_hours": 1128.0
+    "in_port_hours": 1128.6
   },
   {
     "call_sign": "VRIG8",
@@ -4762,7 +4883,7 @@
     "is_wio": false,
     "event_time": "2026-10-13 23:41",
     "event_date": "2026-10-13",
-    "in_port_hours": 1318.3
+    "in_port_hours": 1318.9
   },
   {
     "call_sign": "8968",
@@ -4792,7 +4913,7 @@
     "is_wio": false,
     "event_time": "2026-09-29 17:40",
     "event_date": "2026-09-29",
-    "in_port_hours": 1660.3
+    "in_port_hours": 1660.9
   },
   {
     "call_sign": "ELPW3",
@@ -4822,7 +4943,7 @@
     "is_wio": false,
     "event_time": "2026-08-28 12:18",
     "event_date": "2026-08-28",
-    "in_port_hours": 2433.7
+    "in_port_hours": 2434.3
   },
   {
     "call_sign": "8937",
@@ -4852,7 +4973,7 @@
     "is_wio": false,
     "event_time": "2026-07-30 17:19",
     "event_date": "2026-07-30",
-    "in_port_hours": 3124.7
+    "in_port_hours": 3125.3
   },
   {
     "call_sign": "8580",
@@ -4882,7 +5003,7 @@
     "is_wio": false,
     "event_time": "2026-07-30 15:30",
     "event_date": "2026-07-30",
-    "in_port_hours": 3126.5
+    "in_port_hours": 3127.1
   },
   {
     "call_sign": "C6CL5",
@@ -4912,7 +5033,7 @@
     "is_wio": false,
     "event_time": "2026-07-28 12:42",
     "event_date": "2026-07-28",
-    "in_port_hours": 3177.3
+    "in_port_hours": 3177.9
   },
   {
     "call_sign": "VRSG6",
@@ -4942,7 +5063,7 @@
     "is_wio": false,
     "event_time": "2026-07-02 09:00",
     "event_date": "2026-07-02",
-    "in_port_hours": 3805.0
+    "in_port_hours": 3805.6
   },
   {
     "call_sign": "8796",
@@ -4972,7 +5093,7 @@
     "is_wio": false,
     "event_time": "2025-11-14 16:47",
     "event_date": "2025-11-14",
-    "in_port_hours": 9317.2
+    "in_port_hours": 9317.8
   },
   {
     "call_sign": "VRJW8",
@@ -5002,7 +5123,7 @@
     "is_wio": false,
     "event_time": "2025-06-28 17:44",
     "event_date": "2025-06-28",
-    "in_port_hours": 12652.2
+    "in_port_hours": 12652.8
   },
   {
     "call_sign": "8585",
@@ -5032,7 +5153,7 @@
     "is_wio": false,
     "event_time": "2025-03-18 14:00",
     "event_date": "2025-03-18",
-    "in_port_hours": 15104.0
+    "in_port_hours": 15104.6
   },
   {
     "call_sign": "VRSG7",
@@ -5062,7 +5183,7 @@
     "is_wio": false,
     "event_time": "2024-10-29 18:38",
     "event_date": "2024-10-29",
-    "in_port_hours": 18459.3
+    "in_port_hours": 18459.9
   },
   {
     "call_sign": "T8A3401",
@@ -5092,7 +5213,7 @@
     "is_wio": false,
     "event_time": "2024-10-18 15:26",
     "event_date": "2024-10-18",
-    "in_port_hours": 18726.5
+    "in_port_hours": 18727.1
   },
   {
     "call_sign": "T8A4005",
@@ -5122,7 +5243,7 @@
     "is_wio": false,
     "event_time": "2024-10-10 18:02",
     "event_date": "2024-10-10",
-    "in_port_hours": 18915.9
+    "in_port_hours": 18916.5
   },
   {
     "call_sign": "9LU2563",
@@ -5152,7 +5273,7 @@
     "is_wio": false,
     "event_time": "2024-08-19 14:30",
     "event_date": "2024-08-19",
-    "in_port_hours": 20167.5
+    "in_port_hours": 20168.1
   },
   {
     "call_sign": "8800061",
@@ -5182,7 +5303,7 @@
     "is_wio": false,
     "event_time": "2024-02-03 16:56",
     "event_date": "2024-02-03",
-    "in_port_hours": 24917.0
+    "in_port_hours": 24917.6
   },
   {
     "call_sign": "HP3372",
@@ -5212,7 +5333,7 @@
     "is_wio": false,
     "event_time": "2023-11-10 06:27",
     "event_date": "2023-11-10",
-    "in_port_hours": 26967.5
+    "in_port_hours": 26968.1
   },
   {
     "call_sign": "T8A4067",
@@ -5242,7 +5363,7 @@
     "is_wio": false,
     "event_time": "2023-10-21 13:06",
     "event_date": "2023-10-21",
-    "in_port_hours": 27440.9
+    "in_port_hours": 27441.5
   },
   {
     "call_sign": "8657",
@@ -5272,7 +5393,7 @@
     "is_wio": false,
     "event_time": "2023-05-09 18:00",
     "event_date": "2023-05-09",
-    "in_port_hours": 31396.0
+    "in_port_hours": 31396.6
   },
   {
     "call_sign": "8656",
@@ -5302,7 +5423,7 @@
     "is_wio": false,
     "event_time": "2023-04-22 12:00",
     "event_date": "2023-04-22",
-    "in_port_hours": 31810.0
+    "in_port_hours": 31810.6
   },
   {
     "call_sign": "ZGFB6",
@@ -5332,7 +5453,7 @@
     "is_wio": false,
     "event_time": "2022-11-15 21:09",
     "event_date": "2022-11-15",
-    "in_port_hours": 35592.8
+    "in_port_hours": 35593.4
   },
   {
     "call_sign": "BXBS",
@@ -5362,7 +5483,7 @@
     "is_wio": false,
     "event_time": "2018-08-09 19:34",
     "event_date": "2018-08-09",
-    "in_port_hours": 73010.4
+    "in_port_hours": 73011.0
   },
   {
     "call_sign": "VRYG2",
@@ -5392,7 +5513,7 @@
     "is_wio": false,
     "event_time": "2016-06-02 22:28",
     "event_date": "2016-06-02",
-    "in_port_hours": 92159.5
+    "in_port_hours": 92160.1
   },
   {
     "call_sign": "8344",
@@ -5422,7 +5543,7 @@
     "is_wio": false,
     "event_time": "2014-09-25 16:00",
     "event_date": "2014-09-25",
-    "in_port_hours": 106950.0
+    "in_port_hours": 106950.6
   },
   {
     "call_sign": "8357",
@@ -5452,7 +5573,7 @@
     "is_wio": false,
     "event_time": "2011-12-28 11:05",
     "event_date": "2011-12-28",
-    "in_port_hours": 131002.9
+    "in_port_hours": 131003.5
   },
   {
     "call_sign": "8355",
@@ -5482,6 +5603,6 @@
     "is_wio": false,
     "event_time": "2011-11-22 16:30",
     "event_date": "2011-11-22",
-    "in_port_hours": 131861.5
+    "in_port_hours": 131862.1
   }
 ]
