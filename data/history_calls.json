@@ -1,17 +1,137 @@
 [
   {
-    "call_sign": "9V7590",
-    "vessel_name": "WAN HAI 102",
-    "ship_type": "CONTAINER",
-    "agent_name": "HYALINE SHIPPING (HK) CO LTD",
-    "location": "KWAICHUNG CONTR. BERTH NO.18 (TERMINAL9)",
-    "arrival_time": "2026-12-18 05:22",
+    "call_sign": "3E3453",
+    "vessel_name": "PHOENIX SKY",
+    "ship_type": "BULK/ WOODCHIP/ CEMENT/ ORE CARRIER",
+    "agent_name": "GRANDFAME SHIP MANAGEMENT LTD",
+    "location": "SOUTH LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-18 12:25",
     "departure_time": "",
     "status": "In Port",
+    "flag": "PANAMA",
+    "imo_no": "9925734",
+    "last_port": "BAYUQUAN, LN",
+    "next_port": "CIGADING",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "散货船 (Bulk Carrier)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 1.0,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 12:25",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "9V7222",
+    "vessel_name": "WHUTTHI BHUM",
+    "ship_type": "CONTAINER",
+    "agent_name": "OCEANLINKS MARINE LIMITED",
+    "location": "SOUTH LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-18 12:21",
+    "departure_time": "2026-12-18 12:22",
+    "status": "Departed",
     "flag": "SINGAPORE",
-    "imo_no": "9493303",
-    "last_port": "",
-    "next_port": "",
+    "imo_no": "",
+    "last_port": "SHANGHAI, SH",
+    "next_port": "NANSHA, PANYU",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP05505i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": 0.0,
+    "in_port_hours": null,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 12:21",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "C6FN9",
+    "vessel_name": "CMA CGM CHIWAN",
+    "ship_type": "CONTAINER",
+    "agent_name": "CMA CGM (HONG KONG) LIMITED",
+    "location": "SOUTH LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-18 11:48",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "BAHAMAS",
+    "imo_no": "9224312",
+    "last_port": "SHANGHAI, SH",
+    "next_port": "SHEKOU, SHENZHEN",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 1.6,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 11:48",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "3E8322",
+    "vessel_name": "GOLD SEA",
+    "ship_type": "GENERAL / HEAVY LIFT CARGO",
+    "agent_name": "TEXCO MARINE AGENCY LIMITED",
+    "location": "SOUTH LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-18 11:36",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "PANAMA",
+    "imo_no": "1100194",
+    "last_port": "OTHER, RUSSIAN",
+    "next_port": "SINGAPORE",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "杂货/多用途船 (General/MPV)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 1.8,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 11:36",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "V7A7461",
+    "vessel_name": "TS PENANG",
+    "ship_type": "CONTAINER",
+    "agent_name": "T.S. LINES (HK) LIMITED",
+    "location": "KWAICHUNG CONTR. BERTH NO. 2 (TERMINAL 2)",
+    "arrival_time": "2026-12-18 10:24",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "MARSHALL ISLANDS",
+    "imo_no": "9948877",
+    "last_port": "KAOHSIUNG",
+    "next_port": "SHEKOU, SHENZHEN",
     "max_draft": "",
     "trip_no": "",
     "sources": [
@@ -22,7 +142,491 @@
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 0.7,
+    "in_port_hours": 3.0,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 10:24",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "C6KQ9",
+    "vessel_name": "PADIAN 3",
+    "ship_type": "CONTAINER",
+    "agent_name": "SITC SHIPPING AGENCY (HK) COMPANY LIMITED",
+    "location": "KWAICHUNG CONTR. BERTH NO. 3 (TERMINAL 3)",
+    "arrival_time": "2026-12-18 10:20",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "BAHAMAS",
+    "imo_no": "9162435",
+    "last_port": "SHEKOU, SHENZHEN",
+    "next_port": "SIHANOUK VILLE",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "葵涌集装箱码头 (Container Terminal)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 3.1,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 10:20",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "BG3757",
+    "vessel_name": "SHENG CING JI",
+    "ship_type": "FISHING",
+    "agent_name": "CHU KONG AGENCY CO LTD",
+    "location": "CHEUNG SHA WAN WHOLESALE FISH MARKET",
+    "arrival_time": "2026-12-18 10:17",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "TAIWAN, CHINA",
+    "imo_no": "TEMP00027",
+    "last_port": "",
+    "next_port": "",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "非商船/辅助船 (Tug/Pass/Other)",
+    "zone_category": "其他码头/泊位 (Other Berth)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 3.1,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 10:17",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "BRTQ",
+    "vessel_name": "YUAN HANG YANG",
+    "ship_type": "RORO/REEFER CARRIER",
+    "agent_name": "BRIGHT CAPITAL SHIPPING CO LIMITED",
+    "location": "NORTH LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-18 10:06",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "CHINA",
+    "imo_no": "9177040",
+    "last_port": "MUSCAT",
+    "next_port": "NANSHA, PANYU",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "滚装/冷藏船 (RoRo/Reefer)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 3.3,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 10:06",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "BG3702",
+    "vessel_name": "HAE FA NO 26",
+    "ship_type": "FISHING",
+    "agent_name": "ISM SHIPPING AGENT COMPANY",
+    "location": "CHEUNG SHA WAN WHOLESALE FISH MARKET",
+    "arrival_time": "2026-12-18 09:45",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "TAIWAN, CHINA",
+    "imo_no": "TEMP00112",
+    "last_port": "KAOHSIUNG",
+    "next_port": "",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "非商船/辅助船 (Tug/Pass/Other)",
+    "zone_category": "其他码头/泊位 (Other Berth)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 3.7,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 09:45",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "9V5375",
+    "vessel_name": "OCEAN MAKMUR",
+    "ship_type": "BULK/ WOODCHIP/ CEMENT/ ORE CARRIER",
+    "agent_name": "SK SHIPPING LIMITED",
+    "location": "SOUTH LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-18 09:18",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "SINGAPORE",
+    "imo_no": "9767077",
+    "last_port": "",
+    "next_port": "OTHER, THAILAND",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "散货船 (Bulk Carrier)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 4.1,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 09:18",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "9HA6256",
+    "vessel_name": "CMA CGM ATLANTIC",
+    "ship_type": "CONTAINER",
+    "agent_name": "CMA CGM (HONG KONG) LIMITED",
+    "location": "EASTERN UNDEFINED ANCHORAGES",
+    "arrival_time": "2026-12-18 09:02",
+    "departure_time": "2026-12-18 09:08",
+    "status": "Departed",
+    "flag": "MALTA",
+    "imo_no": "",
+    "last_port": "QINGDAO",
+    "next_port": "SHEKOU, SHENZHEN",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP05505i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "其他锚地 (Other Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": 0.1,
+    "in_port_hours": null,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 09:02",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "BPLY3",
+    "vessel_name": "ZHONG GU GUI YANG",
+    "ship_type": "CONTAINER",
+    "agent_name": "CMA CGM ASIA SHIPPING PTE. LTD.",
+    "location": "KWAICHUNG CONTR. BERTH NO. 9 (TERMINAL 7)",
+    "arrival_time": "2026-12-18 08:57",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "CHINA",
+    "imo_no": "9933872",
+    "last_port": "",
+    "next_port": "SHEKOU, SHENZHEN",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "葵涌集装箱码头 (Container Terminal)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 4.5,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 08:57",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "BPPB3",
+    "vessel_name": "JIAN HANG FENG DA",
+    "ship_type": "CHEMICAL",
+    "agent_name": "PENAVICO (HONG KONG) LIMITED",
+    "location": "SOUTH EAST LAMMA DANGEROUS GOODS ANCHORAGE",
+    "arrival_time": "2026-12-18 08:18",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "CHINA",
+    "imo_no": "9982251",
+    "last_port": "MIZUSHIMA",
+    "next_port": "",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "油化气船 (Tanker/Chem/Gas)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 5.1,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 08:18",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "VRMM8",
+    "vessel_name": "GUANG HUA",
+    "ship_type": "BULK/ WOODCHIP/ CEMENT/ ORE CARRIER",
+    "agent_name": "PENAVICO (HONG KONG) LIMITED",
+    "location": "SOUTH LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-18 08:12",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "HONG KONG, CHINA",
+    "imo_no": "9659696",
+    "last_port": "OTHER, CHINA (COAST)",
+    "next_port": "PORT HEDLAND",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "散货船 (Bulk Carrier)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 5.2,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 08:12",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "BLIH",
+    "vessel_name": "YM HORIZON",
+    "ship_type": "CONTAINER",
+    "agent_name": "YANG MING LINE (HONG KONG) LTD",
+    "location": "KWAICHUNG CONTR. BERTH NO. 10 (TERMINAL7)",
+    "arrival_time": "2026-12-18 08:12",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "TAIWAN, CHINA",
+    "imo_no": "9301263",
+    "last_port": "HAIPHONG",
+    "next_port": "KAOHSIUNG",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "葵涌集装箱码头 (Container Terminal)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 5.2,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 08:12",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "V7A7385",
+    "vessel_name": "TS LIANYUNGANG",
+    "ship_type": "CONTAINER",
+    "agent_name": "T.S. LINES (HK) LIMITED",
+    "location": "KWAICHUNG CONTR. BERTH NO. 2 (TERMINAL 2)",
+    "arrival_time": "2026-12-18 07:22",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "MARSHALL ISLANDS",
+    "imo_no": "9948865",
+    "last_port": "",
+    "next_port": "SHEKOU, SHENZHEN",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "葵涌集装箱码头 (Container Terminal)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 6.1,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 07:22",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "3E6025",
+    "vessel_name": "PVT AVIRA",
+    "ship_type": "TANKER (CRUDE,FUEL,DIESEL,LUB)",
+    "agent_name": "GULF AGENCY CO (HK) LTD",
+    "location": "CHERVON (EX CALTEX) OIL TERMINAL W TSING YI",
+    "arrival_time": "2026-12-18 07:07",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "PANAMA",
+    "imo_no": "9414280",
+    "last_port": "TANJUNG PELEPAS",
+    "next_port": "",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "油化气船 (Tanker/Chem/Gas)",
+    "zone_category": "油库/化工码头 (Oil/Chem Terminal)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 6.3,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 07:07",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "VRJS2",
+    "vessel_name": "OOCL NEW YORK",
+    "ship_type": "CONTAINER",
+    "agent_name": "OOCL HONG KONG BRANCH",
+    "location": "KWAICHUNG CONTR. BERTH NO. 12 (TERMINAL 8)",
+    "arrival_time": "2026-12-18 06:56",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "HONG KONG, CHINA",
+    "imo_no": "9198109",
+    "last_port": "",
+    "next_port": "YANTIAN, GD",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "葵涌集装箱码头 (Container Terminal)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 6.5,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 06:56",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "5BDR6",
+    "vessel_name": "SPECTRUM OF THE SEAS",
+    "ship_type": "PASSENGER",
+    "agent_name": "WALLEM SHIPPING (HK) LTD",
+    "location": "KAI TAK CRUISE TERMINAL",
+    "arrival_time": "2026-12-18 06:17",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "CYPRUS",
+    "imo_no": "9778856",
+    "last_port": "",
+    "next_port": "OPEN SEA",
+    "max_draft": "",
+    "trip_no": "",
+    "sources": [
+      "RP05005i",
+      "RP06005i"
+    ],
+    "ship_type_group": "非商船/辅助船 (Tug/Pass/Other)",
+    "zone_category": "其他码头/泊位 (Other Berth)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 7.1,
+    "is_laid_up": false,
+    "is_bunkering_candidate": false,
+    "is_wio": false,
+    "event_time": "2026-12-18 06:17",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "8PVF",
+    "vessel_name": "PU FA",
+    "ship_type": "BULK/ WOODCHIP/ CEMENT/ ORE CARRIER",
+    "agent_name": "OCEAN PEACE HOLDING LIMITED",
+    "location": "SOUTH LAMMA ANCHORAGE",
+    "arrival_time": "2026-12-18 05:58",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "BARBADOS",
+    "imo_no": "9284881",
+    "last_port": "SHANWEI, GD",
+    "next_port": "OTHER, INDONESIA",
+    "max_draft": "8",
+    "trip_no": "2612173711",
+    "sources": [
+      "RP05005",
+      "RP05005i",
+      "RP06005",
+      "RP06005i"
+    ],
+    "ship_type_group": "散货船 (Bulk Carrier)",
+    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
+    "is_anchorage": true,
+    "stay_hours": null,
+    "in_port_hours": 7.5,
+    "is_laid_up": false,
+    "is_bunkering_candidate": true,
+    "is_wio": false,
+    "event_time": "2026-12-18 05:58",
+    "event_date": "2026-12-18"
+  },
+  {
+    "call_sign": "9V7590",
+    "vessel_name": "WAN HAI 102",
+    "ship_type": "CONTAINER",
+    "agent_name": "HYALINE SHIPPING (HK) CO LTD",
+    "location": "KWAICHUNG CONTR. BERTH NO.18 (TERMINAL9)",
+    "arrival_time": "2026-12-18 05:22",
+    "departure_time": "",
+    "status": "In Port",
+    "flag": "SINGAPORE",
+    "imo_no": "9493303",
+    "last_port": "KAOHSIUNG",
+    "next_port": "SHEKOU, SHENZHEN",
+    "max_draft": "7.4",
+    "trip_no": "2612173708",
+    "sources": [
+      "RP05005",
+      "RP05005i",
+      "RP06005",
+      "RP06005i"
+    ],
+    "ship_type_group": "集装箱船 (Container)",
+    "zone_category": "葵涌集装箱码头 (Container Terminal)",
+    "is_anchorage": false,
+    "stay_hours": null,
+    "in_port_hours": 8.1,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -42,10 +646,12 @@
     "imo_no": "",
     "last_port": "ZHOUSHAN",
     "next_port": "NANSHA, PANYU",
-    "max_draft": "",
+    "max_draft": "12",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i"
     ],
     "ship_type_group": "集装箱船 (Container)",
@@ -71,18 +677,20 @@
     "flag": "MARSHALL ISLANDS",
     "imo_no": "9870977",
     "last_port": "INCHEON",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "HAIPHONG",
+    "max_draft": "8.1",
+    "trip_no": "2612152765",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 2.4,
+    "in_port_hours": 9.7,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -102,10 +710,12 @@
     "imo_no": "9973509",
     "last_port": "NGHI SON",
     "next_port": "SUAO",
-    "max_draft": "",
+    "max_draft": "6.5",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -132,18 +742,20 @@
     "flag": "LIBERIA",
     "imo_no": "9842360",
     "last_port": "SHANGHAI, SH",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "HAIPHONG",
+    "max_draft": "9.1",
+    "trip_no": "2612163411",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 2.5,
+    "in_port_hours": 9.8,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -163,10 +775,12 @@
     "imo_no": "",
     "last_port": "NINGBO, ZJ",
     "next_port": "NANSHA, PANYU",
-    "max_draft": "",
+    "max_draft": "12",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i"
     ],
     "ship_type_group": "集装箱船 (Container)",
@@ -192,18 +806,20 @@
     "flag": "VIETNAM",
     "imo_no": "9522788",
     "last_port": "HAIPHONG",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "NANSHA, PANYU",
+    "max_draft": "6.8",
+    "trip_no": "2612163205",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 4.5,
+    "in_port_hours": 11.8,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -219,14 +835,16 @@
     "arrival_time": "2026-12-18 00:30",
     "departure_time": "2026-12-18 00:31",
     "status": "Departed",
-    "flag": "",
+    "flag": "MARSHALL ISLANDS",
     "imo_no": "",
     "last_port": "SHEKOU, SHENZHEN",
-    "next_port": "",
-    "max_draft": "",
+    "next_port": "SHEKOU, SHENZHEN",
+    "max_draft": "11",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i"
     ],
     "ship_type_group": "集装箱船 (Container)",
@@ -247,23 +865,26 @@
     "agent_name": "WIO SHIPPING SERVICE LIMITED",
     "location": "SOUTH LAMMA ANCHORAGE",
     "arrival_time": "2026-12-18 00:22",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 06:12",
+    "status": "Departed",
     "flag": "PANAMA",
     "imo_no": "1156674",
     "last_port": "OTHER, INDONESIA",
     "next_port": "HAIPHONG",
-    "max_draft": "",
-    "trip_no": "",
+    "max_draft": "7.9",
+    "trip_no": "2612142485",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "杂货/多用途船 (General/MPV)",
     "zone_category": "南丫加油锚地 (Lamma Anchorage)",
     "is_anchorage": true,
-    "stay_hours": null,
-    "in_port_hours": 5.7,
+    "stay_hours": 5.8,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": true,
     "is_wio": true,
@@ -282,18 +903,20 @@
     "flag": "PORTUGAL",
     "imo_no": "9950143",
     "last_port": "SHANGHAI, SH",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "BRISBANE",
+    "max_draft": "11",
+    "trip_no": "2612163360",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 6.5,
+    "in_port_hours": 13.8,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -311,19 +934,21 @@
     "status": "In Port",
     "flag": "PANAMA",
     "imo_no": "9138123",
-    "last_port": "",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "last_port": "NANSHA, PANYU",
+    "next_port": "OPEN SEA",
+    "max_draft": "8.7",
+    "trip_no": "2612142374",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "杂货/多用途船 (General/MPV)",
     "zone_category": "南丫加油锚地 (Lamma Anchorage)",
     "is_anchorage": true,
     "stay_hours": null,
-    "in_port_hours": 7.5,
+    "in_port_hours": 14.8,
     "is_laid_up": false,
     "is_bunkering_candidate": true,
     "is_wio": false,
@@ -337,23 +962,27 @@
     "agent_name": "PENAVICO (HONG KONG) LIMITED",
     "location": "SOUTH LAMMA ANCHORAGE",
     "arrival_time": "2026-12-17 21:38",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 05:21",
+    "status": "Departed",
     "flag": "CHINA",
     "imo_no": "9464223",
     "last_port": "KARACHI",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "DONGGUAN, GD",
+    "max_draft": "5.3",
+    "trip_no": "2612163196",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
+      "RP05505i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "杂货/多用途船 (General/MPV)",
     "zone_category": "南丫加油锚地 (Lamma Anchorage)",
     "is_anchorage": true,
-    "stay_hours": null,
-    "in_port_hours": 8.5,
+    "stay_hours": 7.7,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": true,
     "is_wio": false,
@@ -373,10 +1002,12 @@
     "imo_no": "",
     "last_port": "BUSAN",
     "next_port": "OTHER, VIETNAM",
-    "max_draft": "",
+    "max_draft": "14.57",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i"
     ],
     "ship_type_group": "散货船 (Bulk Carrier)",
@@ -402,11 +1033,13 @@
     "flag": "SINGAPORE",
     "imo_no": "",
     "last_port": "SHANTOU, GD",
-    "next_port": "",
-    "max_draft": "",
+    "next_port": "NANSHA, PANYU",
+    "max_draft": "9.5",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i"
     ],
     "ship_type_group": "集装箱船 (Container)",
@@ -431,12 +1064,14 @@
     "status": "Departed",
     "flag": "BAHAMAS",
     "imo_no": "",
-    "last_port": "",
+    "last_port": "FANGCHENG, GX",
     "next_port": "ZHUHAI, GD",
-    "max_draft": "",
+    "max_draft": "6.1",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i"
     ],
     "ship_type_group": "散货船 (Bulk Carrier)",
@@ -463,10 +1098,12 @@
     "imo_no": "",
     "last_port": "HONGAI",
     "next_port": "TAIZHOU",
-    "max_draft": "",
+    "max_draft": "7.6",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i"
     ],
     "ship_type_group": "油化气船 (Tanker/Chem/Gas)",
@@ -493,10 +1130,12 @@
     "imo_no": "9723124",
     "last_port": "ULSAN",
     "next_port": "GUANGZHOU",
-    "max_draft": "",
+    "max_draft": "11.1",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -516,27 +1155,31 @@
     "vessel_name": "CHANG YANG JIN HE",
     "ship_type": "BULK/ WOODCHIP/ CEMENT/ ORE CARRIER",
     "agent_name": "SGS HONG KONG LIMITED",
-    "location": "SOUTH WEST LAMMA ANCHORAGE",
+    "location": "SOUTH CHEUNG CHAU PILOT STATION WATER",
     "arrival_time": "2026-12-17 20:00",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 05:17",
+    "status": "Departed",
     "flag": "CHINA",
     "imo_no": "9223497",
     "last_port": "TAISHAN, GONGYI, GD",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "OPEN SEA",
+    "max_draft": "6.9",
+    "trip_no": "2612152810",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
+      "RP05505i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "散货船 (Bulk Carrier)",
-    "zone_category": "南丫加油锚地 (Lamma Anchorage)",
-    "is_anchorage": true,
-    "stay_hours": null,
-    "in_port_hours": 10.1,
+    "zone_category": "其他码头/泊位 (Other Berth)",
+    "is_anchorage": false,
+    "stay_hours": 9.3,
+    "in_port_hours": null,
     "is_laid_up": false,
-    "is_bunkering_candidate": true,
+    "is_bunkering_candidate": false,
     "is_wio": false,
     "event_time": "2026-12-17 20:00",
     "event_date": "2026-12-17"
@@ -554,10 +1197,12 @@
     "imo_no": "9796951",
     "last_port": "CAMPHA",
     "next_port": "OTHER, PERU",
-    "max_draft": "",
+    "max_draft": "13.02",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -583,12 +1228,14 @@
     "status": "Departed",
     "flag": "HONG KONG, CHINA",
     "imo_no": "9291303",
-    "last_port": "",
+    "last_port": "DONGGUAN, GD",
     "next_port": "PORT KLANG",
-    "max_draft": "",
+    "max_draft": "7.5",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -616,10 +1263,12 @@
     "imo_no": "9146950",
     "last_port": "GAOLAN, ZHUHAI",
     "next_port": "SAMARINDA",
-    "max_draft": "",
+    "max_draft": "6.6",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -641,23 +1290,26 @@
     "agent_name": "NAMSUNG SHIPPING HONG KONG LIMITED",
     "location": "KWAICHUNG CONTR. BERTH NO.1 (TERMINAL 1)",
     "arrival_time": "2026-12-17 18:16",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 06:59",
+    "status": "Departed",
     "flag": "LIBERIA",
     "imo_no": "9961130",
     "last_port": "HO CHI MINH CITY",
     "next_port": "SHEKOU, SHENZHEN",
-    "max_draft": "",
-    "trip_no": "",
+    "max_draft": "9.6",
+    "trip_no": "2612152776",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
-    "in_port_hours": 11.8,
+    "stay_hours": 12.7,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -676,18 +1328,20 @@
     "flag": "HONG KONG, CHINA",
     "imo_no": "9698381",
     "last_port": "KAOHSIUNG",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "KEELUNG",
+    "max_draft": "6.8",
+    "trip_no": "2612152822",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 12.3,
+    "in_port_hours": 19.6,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -701,23 +1355,26 @@
     "agent_name": "OCEANLINKS MARINE LIMITED",
     "location": "KWAICHUNG CONTR. BERTH NO. 7 (TERMINAL 6)",
     "arrival_time": "2026-12-17 17:42",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 06:01",
+    "status": "Departed",
     "flag": "HONG KONG, CHINA",
     "imo_no": "9704594",
     "last_port": "NANSHA, PANYU",
     "next_port": "SHANGHAI, SH",
-    "max_draft": "",
-    "trip_no": "",
+    "max_draft": "8.2",
+    "trip_no": "2612163466",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
-    "in_port_hours": 12.4,
+    "stay_hours": 12.3,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -737,17 +1394,19 @@
     "imo_no": "9611682",
     "last_port": "QINZHOU, GX",
     "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "max_draft": "11.7",
+    "trip_no": "2612152882",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "油化气船 (Tanker/Chem/Gas)",
     "zone_category": "油库/化工码头 (Oil/Chem Terminal)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 12.6,
+    "in_port_hours": 20.0,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -767,10 +1426,12 @@
     "imo_no": "1108469",
     "last_port": "LAEM CHABANG",
     "next_port": "NANSHA, PANYU",
-    "max_draft": "",
+    "max_draft": "7.4",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -797,11 +1458,13 @@
     "flag": "BAHAMAS",
     "imo_no": "9602863",
     "last_port": "MAOMING",
-    "next_port": "",
-    "max_draft": "",
+    "next_port": "SHANGHAI, SH",
+    "max_draft": "5.8",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -828,11 +1491,13 @@
     "flag": "MARSHALL ISLANDS",
     "imo_no": "1112642",
     "last_port": "DALIAN, LN",
-    "next_port": "",
-    "max_draft": "",
+    "next_port": "OPEN SEA",
+    "max_draft": "8.6",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -860,10 +1525,12 @@
     "imo_no": "1142996",
     "last_port": "ZHENJIANG, JS",
     "next_port": "OTHER, NAMIBIA",
-    "max_draft": "",
+    "max_draft": "5.5",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -889,12 +1556,14 @@
     "status": "Departed",
     "flag": "SINGAPORE",
     "imo_no": "9300465",
-    "last_port": "",
-    "next_port": "",
-    "max_draft": "",
+    "last_port": "YANTIAN, SHENZHEN",
+    "next_port": "SYDNEY",
+    "max_draft": "12.9",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -916,23 +1585,26 @@
     "agent_name": "MEDITERRANEAN SHIPPING COMPANY (HONG KONG) LIMITED",
     "location": "KWAICHUNG CONTR. BERTH NO.18 (TERMINAL9)",
     "arrival_time": "2026-12-17 15:51",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 07:53",
+    "status": "Departed",
     "flag": "LIBERIA",
     "imo_no": "9110975",
     "last_port": "SINGAPORE",
     "next_port": "NANSHA, PANYU",
-    "max_draft": "",
-    "trip_no": "",
+    "max_draft": "11.7",
+    "trip_no": "2612163365",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
-    "in_port_hours": 14.3,
+    "stay_hours": 16.0,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -952,10 +1624,12 @@
     "imo_no": "9950545",
     "last_port": "NANSHA, PANYU",
     "next_port": "OPEN SEA",
-    "max_draft": "",
+    "max_draft": "7.3",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -983,10 +1657,12 @@
     "imo_no": "9700512",
     "last_port": "SOUTHAMPTON",
     "next_port": "HUANGPU, GD",
-    "max_draft": "",
+    "max_draft": "10.4",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1012,12 +1688,14 @@
     "status": "Departed",
     "flag": "PANAMA",
     "imo_no": "",
-    "last_port": "",
+    "last_port": "YANGPU",
     "next_port": "CIGADING",
-    "max_draft": "",
+    "max_draft": "7.6",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i"
     ],
     "ship_type_group": "散货船 (Bulk Carrier)",
@@ -1038,23 +1716,26 @@
     "agent_name": "TEXCO MARINE AGENCY LIMITED",
     "location": "SOUTH LAMMA ANCHORAGE",
     "arrival_time": "2026-12-17 14:04",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 05:45",
+    "status": "Departed",
     "flag": "PANAMA",
     "imo_no": "1125895",
     "last_port": "OTHER, INDIA",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "SINGAPORE",
+    "max_draft": "7.8",
+    "trip_no": "2612153116",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "杂货/多用途船 (General/MPV)",
     "zone_category": "南丫加油锚地 (Lamma Anchorage)",
     "is_anchorage": true,
-    "stay_hours": null,
-    "in_port_hours": 16.0,
+    "stay_hours": 15.7,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": true,
     "is_wio": false,
@@ -1073,11 +1754,13 @@
     "flag": "MARSHALL ISLANDS",
     "imo_no": "9938793",
     "last_port": "PUTIAN, FJ",
-    "next_port": "",
-    "max_draft": "",
+    "next_port": "OPEN SEA",
+    "max_draft": "7.6",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1105,10 +1788,12 @@
     "imo_no": "",
     "last_port": "NANSHA, PANYU",
     "next_port": "SHANGHAI, SH",
-    "max_draft": "",
+    "max_draft": "11.5",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i"
     ],
     "ship_type_group": "集装箱船 (Container)",
@@ -1135,10 +1820,12 @@
     "imo_no": "9217216",
     "last_port": "TAICANG,CN",
     "next_port": "SUEZ",
-    "max_draft": "",
+    "max_draft": "7.55",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1160,23 +1847,26 @@
     "agent_name": "KONG HING AGENCY LTD",
     "location": "KWAICHUNG CONTR. BERTH NO. 9 (TERMINAL 7)",
     "arrival_time": "2026-12-17 10:55",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 07:25",
+    "status": "Departed",
     "flag": "LIBERIA",
     "imo_no": "9971355",
     "last_port": "PENANG ISLAND",
     "next_port": "SHANGHAI, SH",
-    "max_draft": "",
-    "trip_no": "",
+    "max_draft": "9.9",
+    "trip_no": "2612152824",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
-    "in_port_hours": 19.2,
+    "stay_hours": 20.5,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -1194,12 +1884,14 @@
     "status": "Departed",
     "flag": "MARSHALL ISLANDS",
     "imo_no": "9448839",
-    "last_port": "",
+    "last_port": "HAIPHONG",
     "next_port": "BUSAN",
-    "max_draft": "",
+    "max_draft": "7.4",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1227,10 +1919,12 @@
     "imo_no": "9784245",
     "last_port": "NANSHA, PANYU",
     "next_port": "SHEKOU, SHENZHEN",
-    "max_draft": "",
+    "max_draft": "7.7",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1252,23 +1946,26 @@
     "agent_name": "COSCO SHIPPING CONTAINER LINE AGENCIES LIMITED",
     "location": "KWAICHUNG CONTR. BERTH NO. 10 (TERMINAL7)",
     "arrival_time": "2026-12-17 09:35",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 07:12",
+    "status": "Departed",
     "flag": "PORTUGAL",
     "imo_no": "9373462",
-    "last_port": "",
+    "last_port": "HO CHI MINH CITY",
     "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "max_draft": "9",
+    "trip_no": "2612163183",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
-    "in_port_hours": 20.5,
+    "stay_hours": 21.6,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -1287,18 +1984,20 @@
     "flag": "TAIWAN, CHINA",
     "imo_no": "TEMP00225",
     "last_port": "KAOHSIUNG",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "KAOHSIUNG",
+    "max_draft": "2.5",
+    "trip_no": "2612152692",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "非商船/辅助船 (Tug/Pass/Other)",
     "zone_category": "其他码头/泊位 (Other Berth)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 20.6,
+    "in_port_hours": 27.9,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -1318,10 +2017,12 @@
     "imo_no": "9283849",
     "last_port": "WEIFANG, CHINA",
     "next_port": "OPEN SEA",
-    "max_draft": "",
+    "max_draft": "9.3",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1341,25 +2042,27 @@
     "vessel_name": "SHENG YI FA NO.168",
     "ship_type": "FISHING",
     "agent_name": "ISM SHIPPING AGENT COMPANY",
-    "location": "KWUN TONG FISH MARKET",
+    "location": "EASTERN QUARANTINE ANCHORAGE",
     "arrival_time": "2026-12-17 08:02",
     "departure_time": "",
     "status": "In Port",
     "flag": "TAIWAN, CHINA",
     "imo_no": "TEMP00223",
     "last_port": "KAOHSIUNG",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "next_port": "KAOHSIUNG",
+    "max_draft": "3.8",
+    "trip_no": "2612163187",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "非商船/辅助船 (Tug/Pass/Other)",
-    "zone_category": "其他码头/泊位 (Other Berth)",
-    "is_anchorage": false,
+    "zone_category": "其他锚地 (Other Anchorage)",
+    "is_anchorage": true,
     "stay_hours": null,
-    "in_port_hours": 22.1,
+    "in_port_hours": 29.4,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -1377,12 +2080,14 @@
     "status": "Departed",
     "flag": "NORWAY",
     "imo_no": "9520936",
-    "last_port": "",
+    "last_port": "QINZHOU, GX",
     "next_port": "YEOSU",
-    "max_draft": "",
+    "max_draft": "6.5",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1408,12 +2113,14 @@
     "status": "Departed",
     "flag": "HONG KONG, CHINA",
     "imo_no": "9860790",
-    "last_port": "",
+    "last_port": "OTHER, CHINA (COAST)",
     "next_port": "DAMPIER, AUSTRALIA",
-    "max_draft": "",
+    "max_draft": "9",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1439,12 +2146,14 @@
     "status": "Departed",
     "flag": "MALAYSIA",
     "imo_no": "9813852",
-    "last_port": "",
+    "last_port": "NANSHA, PANYU",
     "next_port": "QINZHOU, GX",
-    "max_draft": "",
+    "max_draft": "6.5",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1470,12 +2179,14 @@
     "status": "Departed",
     "flag": "MARSHALL ISLANDS",
     "imo_no": "9713911",
-    "last_port": "",
+    "last_port": "NEWCASTLE",
     "next_port": "SINGAPORE",
-    "max_draft": "",
+    "max_draft": "14.5",
     "trip_no": "",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005i"
     ],
@@ -1501,19 +2212,21 @@
     "status": "In Port",
     "flag": "PANAMA",
     "imo_no": "1014199",
-    "last_port": "",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "last_port": "KAOHSIUNG",
+    "next_port": "SHEKOU, SHENZHEN",
+    "max_draft": "6.3",
+    "trip_no": "2612110815",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "杂货/多用途船 (General/MPV)",
     "zone_category": "其他锚地 (Other Anchorage)",
     "is_anchorage": true,
     "stay_hours": null,
-    "in_port_hours": 23.2,
+    "in_port_hours": 30.5,
     "is_laid_up": false,
     "is_bunkering_candidate": true,
     "is_wio": false,
@@ -1531,19 +2244,21 @@
     "status": "In Port",
     "flag": "MALTA",
     "imo_no": "9308508",
-    "last_port": "",
-    "next_port": "",
-    "max_draft": "",
-    "trip_no": "",
+    "last_port": "HAIPHONG",
+    "next_port": "XIAMEN, FJ",
+    "max_draft": "9.6",
+    "trip_no": "2612142324",
     "sources": [
+      "RP05005",
       "RP05005i",
+      "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 23.5,
+    "in_port_hours": 30.8,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -1568,6 +2283,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1601,6 +2317,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1634,6 +2351,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1656,8 +2374,8 @@
     "agent_name": "EVERGREEN MARINE (HONG KONG) LTD",
     "location": "KWAICHUNG CONTR. BERTH NO. 10 (TERMINAL7)",
     "arrival_time": "2026-12-17 03:38",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 05:57",
+    "status": "Departed",
     "flag": "TAIWAN, CHINA",
     "imo_no": "9784128",
     "last_port": "KAOHSIUNG",
@@ -1667,14 +2385,15 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505i",
       "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
-    "in_port_hours": 26.5,
+    "stay_hours": 26.3,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -1688,8 +2407,8 @@
     "agent_name": "PACIFIC INTERNATIONAL LINES (HK) LTD",
     "location": "KWAICHUNG CONTR. BERTH NO. 12 (TERMINAL 8)",
     "arrival_time": "2026-12-17 03:15",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 05:11",
+    "status": "Departed",
     "flag": "SINGAPORE",
     "imo_no": "9786712",
     "last_port": "NINGBO, ZJ",
@@ -1699,14 +2418,15 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505i",
       "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
-    "in_port_hours": 26.9,
+    "stay_hours": 25.9,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -1731,6 +2451,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1764,6 +2485,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1797,6 +2519,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1819,25 +2542,26 @@
     "agent_name": "KANWAY SHIPPING LIMITED",
     "location": "KWAICHUNG CONTR. BERTH NO. 2 (TERMINAL 2)",
     "arrival_time": "2026-12-17 02:30",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 09:27",
+    "status": "Departed",
     "flag": "TAIWAN, CHINA",
     "imo_no": "9167461",
     "last_port": "KAOHSIUNG",
-    "next_port": "",
+    "next_port": "SHEKOU, SHENZHEN",
     "max_draft": "9",
     "trip_no": "2612163413",
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505i",
       "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
-    "in_port_hours": 27.6,
+    "stay_hours": 30.9,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -1862,6 +2586,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1895,6 +2620,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1928,6 +2654,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1961,6 +2688,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -1988,12 +2716,13 @@
     "flag": "PANAMA",
     "imo_no": "1166095",
     "last_port": "JIANGMEN, GD",
-    "next_port": "",
+    "next_port": "OPEN SEA",
     "max_draft": "6.81",
     "trip_no": "2612163448",
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2027,6 +2756,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2049,8 +2779,8 @@
     "agent_name": "HYALINE SHIPPING (HK) CO LTD",
     "location": "KWAICHUNG CONTR. BERTH NO. 8 (TERMINAL 6)",
     "arrival_time": "2026-12-16 23:25",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 06:19",
+    "status": "Departed",
     "flag": "SINGAPORE",
     "imo_no": "9554078",
     "last_port": "TAIPEI",
@@ -2060,14 +2790,15 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505i",
       "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "集装箱船 (Container)",
     "zone_category": "葵涌集装箱码头 (Container Terminal)",
     "is_anchorage": false,
-    "stay_hours": null,
-    "in_port_hours": 30.7,
+    "stay_hours": 30.9,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -2092,6 +2823,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2125,6 +2857,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2158,6 +2891,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2191,6 +2925,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2224,6 +2959,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2289,6 +3025,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2329,7 +3066,7 @@
     "zone_category": "油库/化工码头 (Oil/Chem Terminal)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 32.4,
+    "in_port_hours": 39.8,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -2445,12 +3182,13 @@
     "flag": "MALTA",
     "imo_no": "9363065",
     "last_port": "TAISHAN, GONGYI, GD",
-    "next_port": "",
+    "next_port": "OTHER, INDONESIA",
     "max_draft": "7.15",
     "trip_no": "2612131824",
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2484,6 +3222,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2549,6 +3288,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2614,6 +3354,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2773,7 +3514,7 @@
     "flag": "HONG KONG, CHINA",
     "imo_no": "9552800",
     "last_port": "JIEYANG",
-    "next_port": "",
+    "next_port": "SINGAPORE",
     "max_draft": "11.98",
     "trip_no": "2612142413",
     "sources": [
@@ -2786,7 +3527,7 @@
     "zone_category": "其他码头/泊位 (Other Berth)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 38.1,
+    "in_port_hours": 45.4,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -2877,6 +3618,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -2917,7 +3659,7 @@
     "zone_category": "南丫加油锚地 (Lamma Anchorage)",
     "is_anchorage": true,
     "stay_hours": null,
-    "in_port_hours": 39.6,
+    "in_port_hours": 46.9,
     "is_laid_up": false,
     "is_bunkering_candidate": true,
     "is_wio": false,
@@ -2942,6 +3684,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -3074,6 +3817,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -3107,6 +3851,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -3266,7 +4011,7 @@
     "flag": "REPUBLIC OF SAN MARINO",
     "imo_no": "8716538",
     "last_port": "YOKOSUKA",
-    "next_port": "",
+    "next_port": "YOKOSUKA",
     "max_draft": "7.5",
     "trip_no": "2612142202",
     "sources": [
@@ -3279,9 +4024,9 @@
     "zone_category": "其他锚地 (Other Anchorage)",
     "is_anchorage": true,
     "stay_hours": null,
-    "in_port_hours": 43.7,
+    "in_port_hours": 51.1,
     "is_laid_up": false,
-    "is_bunkering_candidate": true,
+    "is_bunkering_candidate": false,
     "is_wio": false,
     "event_time": "2026-12-16 10:22",
     "event_date": "2026-12-16"
@@ -3326,8 +4071,8 @@
     "agent_name": "VASTON SHIPPING AGENCY LIMITED",
     "location": "SOUTH EAST LAMMA DANGEROUS GOODS ANCHORAGE",
     "arrival_time": "2026-12-16 09:32",
-    "departure_time": "",
-    "status": "In Port",
+    "departure_time": "2026-12-18 08:07",
+    "status": "Departed",
     "flag": "HONG KONG, CHINA",
     "imo_no": "9903786",
     "last_port": "QINGDAO",
@@ -3337,14 +4082,15 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505i",
       "RP06005",
       "RP06005i"
     ],
     "ship_type_group": "油化气船 (Tanker/Chem/Gas)",
     "zone_category": "南丫加油锚地 (Lamma Anchorage)",
     "is_anchorage": true,
-    "stay_hours": null,
-    "in_port_hours": 44.6,
+    "stay_hours": 46.6,
+    "in_port_hours": null,
     "is_laid_up": false,
     "is_bunkering_candidate": true,
     "is_wio": false,
@@ -3402,6 +4148,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -3534,6 +4281,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -3567,6 +4315,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -3962,6 +4711,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -4002,7 +4752,7 @@
     "zone_category": "其他锚地 (Other Anchorage)",
     "is_anchorage": true,
     "stay_hours": null,
-    "in_port_hours": 51.9,
+    "in_port_hours": 59.3,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -4151,12 +4901,13 @@
     "flag": "SIERRA LEONE",
     "imo_no": "9936484",
     "last_port": "YANTIAN, SHENZHEN",
-    "next_port": "",
+    "next_port": "HO CHI MINH CITY",
     "max_draft": "10.4",
     "trip_no": "2612153054",
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -4263,7 +5014,7 @@
     "zone_category": "南丫加油锚地 (Lamma Anchorage)",
     "is_anchorage": true,
     "stay_hours": null,
-    "in_port_hours": 55.5,
+    "in_port_hours": 62.9,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -4493,7 +5244,7 @@
     "zone_category": "船厂/坞修 (Shipyard/Dock)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 58.5,
+    "in_port_hours": 65.8,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -4518,6 +5269,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -4981,6 +5733,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -6471,7 +7224,7 @@
     "zone_category": "南丫加油锚地 (Lamma Anchorage)",
     "is_anchorage": true,
     "stay_hours": null,
-    "in_port_hours": 87.2,
+    "in_port_hours": 94.6,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -6567,7 +7320,7 @@
     "zone_category": "其他码头/泊位 (Other Berth)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 88.4,
+    "in_port_hours": 95.7,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -7055,6 +7808,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -7930,7 +8684,7 @@
     "zone_category": "其他码头/泊位 (Other Berth)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 109.9,
+    "in_port_hours": 117.2,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -9222,7 +9976,7 @@
     "zone_category": "船厂/坞修 (Shipyard/Dock)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 129.4,
+    "in_port_hours": 136.7,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -9447,6 +10201,7 @@
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -10150,7 +10905,7 @@
     "zone_category": "船厂/坞修 (Shipyard/Dock)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 140.9,
+    "in_port_hours": 148.3,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -11754,12 +12509,13 @@
     "flag": "BARBADOS",
     "imo_no": "9629847",
     "last_port": "TSURUGA",
-    "next_port": "",
+    "next_port": "OPEN SEA",
     "max_draft": "6.9",
     "trip_no": "2612089415",
     "sources": [
       "RP05005",
       "RP05005i",
+      "RP05505",
       "RP05505i",
       "RP06005",
       "RP06005i"
@@ -12061,7 +12817,7 @@
     "zone_category": "其他码头/泊位 (Other Berth)",
     "is_anchorage": false,
     "stay_hours": null,
-    "in_port_hours": 168.4,
+    "in_port_hours": 175.7,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -17405,7 +18161,7 @@
     "zone_category": "南丫加油锚地 (Lamma Anchorage)",
     "is_anchorage": true,
     "stay_hours": null,
-    "in_port_hours": 247.4,
+    "in_port_hours": 254.7,
     "is_laid_up": false,
     "is_bunkering_candidate": false,
     "is_wio": false,
@@ -18860,7 +19616,7 @@
     "is_wio": false,
     "event_time": "2026-12-07 03:27",
     "event_date": "2026-12-07",
-    "in_port_hours": 266.7
+    "in_port_hours": 274.0
   },
   {
     "call_sign": "D5YV9",
@@ -19675,7 +20431,7 @@
     "is_wio": false,
     "event_time": "2026-12-06 19:07",
     "event_date": "2026-12-06",
-    "in_port_hours": 275.0
+    "in_port_hours": 282.3
   },
   {
     "call_sign": "BPCF",
@@ -22068,7 +22824,7 @@
     "is_wio": false,
     "event_time": "2026-12-05 14:31",
     "event_date": "2026-12-05",
-    "in_port_hours": 303.6
+    "in_port_hours": 310.9
   },
   {
     "call_sign": "BH3660",
@@ -22128,7 +22884,7 @@
     "is_wio": false,
     "event_time": "2026-12-04 20:08",
     "event_date": "2026-12-04",
-    "in_port_hours": 322.0
+    "in_port_hours": 329.3
   },
   {
     "call_sign": "BG3702",
@@ -22222,7 +22978,7 @@
     "is_wio": false,
     "event_time": "2026-12-03 18:52",
     "event_date": "2026-12-03",
-    "in_port_hours": 347.2
+    "in_port_hours": 354.6
   },
   {
     "call_sign": "A8VA4",
@@ -22252,7 +23008,7 @@
     "is_wio": false,
     "event_time": "2026-12-03 09:06",
     "event_date": "2026-12-03",
-    "in_port_hours": 357.0
+    "in_port_hours": 364.3
   },
   {
     "call_sign": "HPCY",
@@ -22282,7 +23038,7 @@
     "is_wio": false,
     "event_time": "2026-12-02 07:42",
     "event_date": "2026-12-02",
-    "in_port_hours": 382.4
+    "in_port_hours": 389.7
   },
   {
     "call_sign": "VRYH3",
@@ -22312,7 +23068,7 @@
     "is_wio": false,
     "event_time": "2026-11-30 13:30",
     "event_date": "2026-11-30",
-    "in_port_hours": 424.6
+    "in_port_hours": 431.9
   },
   {
     "call_sign": "A8WB4",
@@ -22342,7 +23098,7 @@
     "is_wio": false,
     "event_time": "2026-11-30 07:55",
     "event_date": "2026-11-30",
-    "in_port_hours": 430.2
+    "in_port_hours": 437.5
   },
   {
     "call_sign": "V3UE2",
@@ -22371,7 +23127,7 @@
     "is_wio": false,
     "event_time": "2026-11-26 20:45",
     "event_date": "2026-11-26",
-    "in_port_hours": 513.4
+    "in_port_hours": 520.7
   },
   {
     "call_sign": "C6VF5",
@@ -22401,7 +23157,7 @@
     "is_wio": false,
     "event_time": "2026-11-26 16:40",
     "event_date": "2026-11-26",
-    "in_port_hours": 517.4
+    "in_port_hours": 524.8
   },
   {
     "call_sign": "J5BG8",
@@ -22431,7 +23187,7 @@
     "is_wio": false,
     "event_time": "2026-11-15 05:30",
     "event_date": "2026-11-15",
-    "in_port_hours": 792.6
+    "in_port_hours": 799.9
   },
   {
     "call_sign": "5IM278",
@@ -22461,7 +23217,7 @@
     "is_wio": false,
     "event_time": "2026-10-21 21:59",
     "event_date": "2026-10-21",
-    "in_port_hours": 1376.1
+    "in_port_hours": 1383.4
   },
   {
     "call_sign": "VRIG8",
@@ -22491,7 +23247,7 @@
     "is_wio": false,
     "event_time": "2026-10-13 23:41",
     "event_date": "2026-10-13",
-    "in_port_hours": 1566.4
+    "in_port_hours": 1573.7
   },
   {
     "call_sign": "8968",
@@ -22521,7 +23277,7 @@
     "is_wio": false,
     "event_time": "2026-09-29 17:40",
     "event_date": "2026-09-29",
-    "in_port_hours": 1908.4
+    "in_port_hours": 1915.8
   },
   {
     "call_sign": "ELPW3",
@@ -22551,7 +23307,7 @@
     "is_wio": false,
     "event_time": "2026-08-28 12:18",
     "event_date": "2026-08-28",
-    "in_port_hours": 2681.8
+    "in_port_hours": 2689.1
   },
   {
     "call_sign": "8937",
@@ -22581,7 +23337,7 @@
     "is_wio": false,
     "event_time": "2026-07-30 17:19",
     "event_date": "2026-07-30",
-    "in_port_hours": 3372.8
+    "in_port_hours": 3380.1
   },
   {
     "call_sign": "8580",
@@ -22611,7 +23367,7 @@
     "is_wio": false,
     "event_time": "2026-07-30 15:30",
     "event_date": "2026-07-30",
-    "in_port_hours": 3374.6
+    "in_port_hours": 3381.9
   },
   {
     "call_sign": "C6CL5",
@@ -22641,7 +23397,7 @@
     "is_wio": false,
     "event_time": "2026-07-28 12:42",
     "event_date": "2026-07-28",
-    "in_port_hours": 3425.4
+    "in_port_hours": 3432.7
   },
   {
     "call_sign": "VRSG6",
@@ -22671,7 +23427,7 @@
     "is_wio": false,
     "event_time": "2026-07-02 09:00",
     "event_date": "2026-07-02",
-    "in_port_hours": 4053.1
+    "in_port_hours": 4060.4
   },
   {
     "call_sign": "8796",
@@ -22701,7 +23457,7 @@
     "is_wio": false,
     "event_time": "2025-11-14 16:47",
     "event_date": "2025-11-14",
-    "in_port_hours": 9565.3
+    "in_port_hours": 9572.6
   },
   {
     "call_sign": "VRJW8",
@@ -22731,7 +23487,7 @@
     "is_wio": false,
     "event_time": "2025-06-28 17:44",
     "event_date": "2025-06-28",
-    "in_port_hours": 12900.4
+    "in_port_hours": 12907.7
   },
   {
     "call_sign": "8585",
@@ -22761,7 +23517,7 @@
     "is_wio": false,
     "event_time": "2025-03-18 14:00",
     "event_date": "2025-03-18",
-    "in_port_hours": 15352.1
+    "in_port_hours": 15359.4
   },
   {
     "call_sign": "VRSG7",
@@ -22791,7 +23547,7 @@
     "is_wio": false,
     "event_time": "2024-10-29 18:38",
     "event_date": "2024-10-29",
-    "in_port_hours": 18707.5
+    "in_port_hours": 18714.8
   },
   {
     "call_sign": "T8A3401",
@@ -22821,7 +23577,7 @@
     "is_wio": false,
     "event_time": "2024-10-18 15:26",
     "event_date": "2024-10-18",
-    "in_port_hours": 18974.7
+    "in_port_hours": 18982.0
   },
   {
     "call_sign": "T8A4005",
@@ -22851,7 +23607,7 @@
     "is_wio": false,
     "event_time": "2024-10-10 18:02",
     "event_date": "2024-10-10",
-    "in_port_hours": 19164.1
+    "in_port_hours": 19171.4
   },
   {
     "call_sign": "9LU2563",
@@ -22881,7 +23637,7 @@
     "is_wio": false,
     "event_time": "2024-08-19 14:30",
     "event_date": "2024-08-19",
-    "in_port_hours": 20415.6
+    "in_port_hours": 20422.9
   },
   {
     "call_sign": "8800061",
@@ -22911,7 +23667,7 @@
     "is_wio": false,
     "event_time": "2024-02-03 16:56",
     "event_date": "2024-02-03",
-    "in_port_hours": 25165.2
+    "in_port_hours": 25172.5
   },
   {
     "call_sign": "HP3372",
@@ -22941,7 +23697,7 @@
     "is_wio": false,
     "event_time": "2023-11-10 06:27",
     "event_date": "2023-11-10",
-    "in_port_hours": 27215.7
+    "in_port_hours": 27223.0
   },
   {
     "call_sign": "T8A4067",
@@ -22971,7 +23727,7 @@
     "is_wio": false,
     "event_time": "2023-10-21 13:06",
     "event_date": "2023-10-21",
-    "in_port_hours": 27689.0
+    "in_port_hours": 27696.3
   },
   {
     "call_sign": "8657",
@@ -23001,7 +23757,7 @@
     "is_wio": false,
     "event_time": "2023-05-09 18:00",
     "event_date": "2023-05-09",
-    "in_port_hours": 31644.1
+    "in_port_hours": 31651.4
   },
   {
     "call_sign": "8656",
@@ -23031,7 +23787,7 @@
     "is_wio": false,
     "event_time": "2023-04-22 12:00",
     "event_date": "2023-04-22",
-    "in_port_hours": 32058.1
+    "in_port_hours": 32065.4
   },
   {
     "call_sign": "ZGFB6",
@@ -23061,7 +23817,7 @@
     "is_wio": false,
     "event_time": "2022-11-15 21:09",
     "event_date": "2022-11-15",
-    "in_port_hours": 35841.0
+    "in_port_hours": 35848.3
   },
   {
     "call_sign": "BXBS",
@@ -23091,7 +23847,7 @@
     "is_wio": false,
     "event_time": "2018-08-09 19:34",
     "event_date": "2018-08-09",
-    "in_port_hours": 73258.5
+    "in_port_hours": 73265.9
   },
   {
     "call_sign": "VRYG2",
@@ -23121,7 +23877,7 @@
     "is_wio": false,
     "event_time": "2016-06-02 22:28",
     "event_date": "2016-06-02",
-    "in_port_hours": 92407.6
+    "in_port_hours": 92415.0
   },
   {
     "call_sign": "8344",
@@ -23151,7 +23907,7 @@
     "is_wio": false,
     "event_time": "2014-09-25 16:00",
     "event_date": "2014-09-25",
-    "in_port_hours": 107198.1
+    "in_port_hours": 107205.4
   },
   {
     "call_sign": "8357",
@@ -23181,7 +23937,7 @@
     "is_wio": false,
     "event_time": "2011-12-28 11:05",
     "event_date": "2011-12-28",
-    "in_port_hours": 131251.0
+    "in_port_hours": 131258.3
   },
   {
     "call_sign": "8355",
@@ -23211,6 +23967,6 @@
     "is_wio": false,
     "event_time": "2011-11-22 16:30",
     "event_date": "2011-11-22",
-    "in_port_hours": 132109.6
+    "in_port_hours": 132116.9
   }
 ]
